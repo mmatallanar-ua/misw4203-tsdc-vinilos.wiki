@@ -3,7 +3,7 @@
 
 ***
 
-| Integrantes              | Email                     | GitHub   |
+| Integrantes              | Email                     | Usuario GitHub   |
 |--------------------------|---------------------------|----------|
 | Alejandro Ortiz Perdomo  | a.ortizp@uniandes.edu.co  | a-ortizp |
 | Julio Andres Rodríguez Fernández |  ja.rodriguezf@uniandes.edu.co | jarodriguezf-uni |
