@@ -1,4 +1,4 @@
-[Home](wiki)
+[Home](Home)
 
 [Contrato y reglas de trabajo](Contrato-y-reglas-de-trabajo)
 
