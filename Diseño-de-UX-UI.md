@@ -12,6 +12,12 @@
 ## HU04 - Consultar la información detallada de un artista
 <img width="519" height="1600" alt="image" src="https://github.com/user-attachments/assets/33d4aaf2-92ba-4272-bfb2-dedb0193da39" />
 
+## HU05 - Consultar listado de coleccionistas
+<img width="584" height="1600" alt="image" src="https://github.com/user-attachments/assets/58480e22-ed31-4ead-83de-468fcbfe1c37" />
+
+## HU06 - Consultar la información detallada de coleccionista
+<img width="565" height="1600" alt="image" src="https://github.com/user-attachments/assets/339c8987-c241-491e-8c6e-99d8ad665b97" />
+
 ## HU07 - Crear un álbum
 <img width="494" height="1341" alt="image" src="https://github.com/user-attachments/assets/03b2ad69-ab82-4c0b-80fd-05134d3aa185" />
 
