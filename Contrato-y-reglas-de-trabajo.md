@@ -46,15 +46,15 @@ Todo el trabajo entregado debe ser **original y de autoría del equipo**. No se 
 
 ---
 
-## ⚙️ 3. Metodología de Trabajo: Scrum Adaptado para Desarrollo Móvil
+## ⚙️ 2. Metodología de Trabajo: Scrum Adaptado para Desarrollo Móvil
 
-### 3.1 Justificación
+### 2.1 Justificación
 
 Se adopta **Scrum** como marco de trabajo principal, adaptado a las restricciones académicas del curso (equipo de cuatro personas, ciclos semanales, entregables iterativos). Scrum permite entregar incrementos verificables cada semana, gestionar el backlog de manera visual, y ejecutar retrospectivas alineadas con las coevaluaciones del curso. Es además el framework más utilizado en equipos de desarrollo de aplicaciones móviles en la industria.
 
 ---
 
-### 3.2 Roles del Equipo
+### 2.2 Roles del Equipo
 
 | Rol | Responsabilidad Principal | Rotación |
 |---|---|---|
@@ -64,7 +64,7 @@ Se adopta **Scrum** como marco de trabajo principal, adaptado a las restriccione
 
 ---
 
-### 3.3 Estructura del Sprint
+### 2.3 Estructura del Sprint
 
 | Parámetro | Valor |
 |---|---|
@@ -76,7 +76,7 @@ Se adopta **Scrum** como marco de trabajo principal, adaptado a las restriccione
 
 ---
 
-### 3.4 Ceremonias Scrum
+### 2.4 Ceremonias Scrum
 
 | Ceremonia | Día y Hora | Duración | Medio | Descripción |
 |---|---|---|---|---|
@@ -89,7 +89,7 @@ Se adopta **Scrum** como marco de trabajo principal, adaptado a las restriccione
 
 ---
 
-### 3.5 Herramientas de Gestión
+### 2.5 Herramientas de Gestión
 
 | Propósito | Herramienta |
 |---|---|
@@ -102,7 +102,7 @@ Se adopta **Scrum** como marco de trabajo principal, adaptado a las restriccione
 
 ---
 
-### 3.6 Proceso de Toma de Decisiones
+### 2.6 Proceso de Toma de Decisiones
 
 1. **Consenso** — primera opción; se busca acuerdo entre todos antes de avanzar.
 2. **Votación simple** — si no hay consenso en 10 min, decide la mayoría (3 de 4).
@@ -110,7 +110,7 @@ Se adopta **Scrum** como marco de trabajo principal, adaptado a las restriccione
 
 ---
 
-### 3.7 Gestión del Repositorio (Git Flow Simplificado)
+### 2.7 Gestión del Repositorio (Git Flow Simplificado)
 
 | Rama | Propósito | Política |
 |---|---|---|
@@ -123,7 +123,7 @@ Se adopta **Scrum** como marco de trabajo principal, adaptado a las restriccione
 
 ---
 
-## ✍️ 4. Firmas
+## ✍️ 3. Firmas
 
 | Nombre | Fecha |
 |---|---|
