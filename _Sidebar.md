@@ -16,7 +16,7 @@
 
 [Planeación](#planeación)
 
-[Diseño de UX/UI](#diseño-de-ux-ui)
+[Diseño de UX/UI](Diseño-de-UX/UI)
 
 ---
 
