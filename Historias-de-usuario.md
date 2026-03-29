@@ -6,6 +6,6 @@
 | [HU03]() |  | |  | 
 | [HU04]() |  | |  | 
 | [HU05]() |  | |  | 
-| [HU06]() |  | |  | 
-| [HU07]() |  | |  | 
+| [HU06]() | | |  | 
+| [HU07]() |Crear un álbum |Como coleccionista quiero agregar un álbum al listado |Victor Cruz  |
 | [HU08]() |  | |  | 
