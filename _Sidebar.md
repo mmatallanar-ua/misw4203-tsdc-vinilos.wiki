@@ -12,7 +12,7 @@
 
 [Backlog](#backlog)
 
-[Historias de Usuario](#Historias-de-usuario)
+[Historias de Usuario](Historias-de-usuario)
 
 [Planeación](#planeación)
 
