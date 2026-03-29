@@ -15,5 +15,5 @@
 ## HU07 - Crear un álbum
 <img width="494" height="1341" alt="image" src="https://github.com/user-attachments/assets/03b2ad69-ab82-4c0b-80fd-05134d3aa185" />
 
-
 ## HU08 - Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo
+![HU08](https://github.com/user-attachments/assets/86652144-7fce-4f3c-a99b-17ae1208a6ac)
