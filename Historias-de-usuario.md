@@ -5,10 +5,10 @@
 | [HU02](HU02) | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Alejandro Ortiz Perdomo | 
 | [HU03](HU03) | Consultar el listado de artistas | Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan | Julio Rodriguez | 
 | [HU04](HU04) | Consultar la información detallada de un artista | Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él | Julio Roriguez | 
-| [HU05]() | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Miguel Matallana | 
-| [HU06]() | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Miguel Matallana | 
-| [HU07]() |Crear un álbum |Como coleccionista quiero agregar un álbum al listado |Victor Cruz  |
-| [HU08]() |Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|Victor Cruz| 
+| [HU05](HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese | Miguel Matallana | 
+| [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Miguel Matallana | 
+| [HU07](HU07) |Crear un álbum |Como coleccionista quiero agregar un álbum al listado |Victor Cruz  |
+| [HU08](HU08) |Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|Victor Cruz| 
 | [HU09]() | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opiníon | Pendiente | 
 | [HU010]() | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Pendiente | 
 | [HU011]() | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Pendiente | 
