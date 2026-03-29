@@ -1,6 +1,9 @@
 [Home](#home)
+
 [Contrato y reglas de trabajo](#contrato-de-trabajo)
+
 [Flujo de trabajo](#flujo-de-trabajo)
+
 [Franja de reuniones](#franja-de-reuniones)
 
 ---
@@ -8,8 +11,11 @@
 # Inception
 
 [Backlog](#backlog)
+
 [Historias de Usuario](#historias-de-usuario)
+
 [Planeación](#planeación)
+
 [Diseño de UX/UI](#diseño-de-ux-ui)
 
 ---
