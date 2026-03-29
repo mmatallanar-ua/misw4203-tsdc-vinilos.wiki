@@ -11,3 +11,7 @@
 
 ## HU04 - Consultar la información detallada de un artista
 <img width="519" height="1600" alt="image" src="https://github.com/user-attachments/assets/33d4aaf2-92ba-4272-bfb2-dedb0193da39" />
+
+## HU07 - Crear un álbum
+
+## HU08 - Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo
