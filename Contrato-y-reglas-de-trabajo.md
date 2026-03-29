@@ -43,3 +43,7 @@ La carga de trabajo se distribuirá de manera equitativa y será acordada en la 
 Todo el trabajo entregado debe ser **original y de autoría del equipo**. No se permitirá el uso de código, texto o artefactos de terceros sin la debida referenciación. En las interacciones prevalecerán el respeto y la escucha activa; los desacuerdos técnicos se resolverán con argumentos y, de no llegarse a consenso en 10 minutos de discusión, se decidirá por **votación de mayoría simple (3 de 4)**. Las decisiones tomadas en equipo son vinculantes para todos.
  
 > **Responsables:** Todos los integrantes de manera individual y colectiva. No tiene responsable único.
+
+---
+### Documento Contrato del Equipo:
+[MISW4203_Contrato_Equipo.pdf](https://uniandes-my.sharepoint.com/:b:/g/personal/m_matallanar_uniandes_edu_co/IQD7bXPN7soBSKdS2KukL9f2Ab8pLvcsf92810BXMRtHyyo?e=GZX5uB)
