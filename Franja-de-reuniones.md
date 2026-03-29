@@ -14,7 +14,7 @@
 | **Sprint Review** | Segundo domingo del sprint — 12:00 p.m. | 45 min | Microsoft Teams | Demostración del incremento y verificación de criterios de aceptación. |
 | **Sprint Retrospectiva** | Segundo domingo del sprint — 2:00 p.m. | 20 min | Microsoft Teams | ¿Qué salió bien? ¿Qué mejorar? Revisión del contrato de equipo si es necesario. |
  
-> ⭐ La reunión del **lunes a las 7:00 p.m.** cumple el **requisito obligatorio del curso** (mínimo 1 hora, con todos los miembros del equipo presentes).
+> ⭐ **Nota:** En caso de que sea necesario, se van a realizar las sesiones del Daily Standup de forma síncrona y se agendará sesión en Microsoft Teams.
  
 ---
  
