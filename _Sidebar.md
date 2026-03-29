@@ -1,6 +1,6 @@
 [Home](#home)
 
-[Contrato y reglas de trabajo](#contrato-de-trabajo)
+[Contrato y reglas de trabajo](Contrato-y-reglas-de-trabajo)
 
 [Flujo de trabajo](#flujo-de-trabajo)
 
