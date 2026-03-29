@@ -80,9 +80,9 @@ Se adopta **Scrum** como marco de trabajo principal, adaptado a las restriccione
 
 | Ceremonia | Día y Hora | Duración | Medio | Descripción |
 |---|---|---|---|---|
-| **Sprint Planning** ⭐ | Lunes — `[HH:MM]` *(franja obligatoria del curso)* | 60 min | Google Meet | Planificación semanal, asignación de tareas y definición de criterios de aceptación. |
+| **Sprint Planning** ⭐ | Lunes — `[19:00]` *(franja obligatoria del curso)* | 60 min | Google Meet | Planificación semanal, asignación de tareas y definición de criterios de aceptación. |
 | **Daily Standup** *(asincrónico)* | Miércoles — antes de las 10 PM | 5 min c/u | WhatsApp/Slack | Cada integrante responde: ¿Qué hice? ¿Qué haré? ¿Hay bloqueos? |
-| **Sprint Review** | Domingo — `[HH:MM]` | 30 min | Google Meet | Demostración del incremento y verificación de criterios de aceptación. |
+| **Sprint Review** | Domingo — `[11:00]` | 30 min | Google Meet | Demostración del incremento y verificación de criterios de aceptación. |
 | **Retrospectiva** | Domingo — tras el Review | 20 min | Google Meet | ¿Qué salió bien? ¿Qué mejorar? Revisión del contrato si es necesario. |
 
 > ⭐ La reunión del lunes cumple el **requisito obligatorio del curso** (mínimo 1 hora). El horario exacto se define en la primera semana.
