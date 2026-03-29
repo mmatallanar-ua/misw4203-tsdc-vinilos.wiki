@@ -1,11 +1,18 @@
 #### Historias de usuario
 | Identificador          | Nombre       | Descripción     | Responsable | 
 |------------------------|--------------|-----------------|-------------|
-| [HU01]() |  | |  | 
-| [HU02]() |  | |  | 
+| [HU01]() | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Alejandro Ortiz Perdomo | 
+| [HU02]() | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | Alejandro Ortiz Perdomo | 
 | [HU03]() |  | |  | 
 | [HU04]() |  | |  | 
 | [HU05]() |  | |  | 
 | [HU06]() | | |  | 
 | [HU07]() |Crear un álbum |Como coleccionista quiero agregar un álbum al listado |Victor Cruz  |
 | [HU08]() |Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|Victor Cruz| 
+| [HU09]() | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opiníon | Pendiente | 
+| [HU010]() | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Pendiente | 
+| [HU011]() | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Pendiente | 
+| [HU012]() | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | Pendiente | 
+| [HU013]() | Crear premios | Como coleccionista quiero agregar nuevos premios para poder asociarlos a los artistas | Pendiente | 
+| [HU014]() | Agregar un premio a un artista | Como coleccionista quiero agregar un premio a un artista para actualizar su información | Pendiente | 
+| [HU015]() | Agregar un álbum a un artista | Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Pendiente | 
