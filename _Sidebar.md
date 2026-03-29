@@ -2,9 +2,9 @@
 
 [Contrato y reglas de trabajo](Contrato-y-reglas-de-trabajo)
 
-[Flujo de trabajo](#flujo-de-trabajo)
+[Flujo de trabajo](Flujo-de-trabajo)
 
-[Franja de reuniones](#franja-de-reuniones)
+[Franja de reuniones](Franja-de-reuniones)
 
 ---
 
