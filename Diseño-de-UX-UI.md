@@ -5,3 +5,9 @@
 
 ## HU02 - Consultar la información detallada de un álbum
 <img width="523" height="1600" alt="screen" src="https://github.com/user-attachments/assets/c88fc658-a191-4a64-9a55-23debf2749d0" />
+
+## HU03 - Consultar el listado de artistas
+<img width="706" height="1600" alt="image" src="https://github.com/user-attachments/assets/7897b73e-8a16-4ef6-96b1-bfb00c35eac3" />
+
+## HU04 - Consultar la información detallada de un artista
+<img width="519" height="1600" alt="image" src="https://github.com/user-attachments/assets/33d4aaf2-92ba-4272-bfb2-dedb0193da39" />
