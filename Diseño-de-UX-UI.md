@@ -1,6 +1,10 @@
-# WireFrames
+# 🎨 Wireframes
 
-## Prototipo de Navegación UX/UI (Wireframe Navegable)
+## 📱 Prototipo de Navegación UX/UI (Wireframe Navegable)
+
+Se diseñó un prototipo de media fidelidad que representa la navegación y las principales pantallas de la aplicación móvil Vinilos, cubriendo las historias de usuario definidas para el MVP.
+
+🔗 Acceso al prototipo:  
 https://stitch.withgoogle.com/preview/3020127031919310987?node-id=9b2d29f84c1d476697df70544aa78b07
 
 ## HU01 - Consultar catálogo de álbumes
