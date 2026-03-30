@@ -1,0 +1,3 @@
+# Planeación
+
+[MISW4203 - Planning y definición Inception.mp4](https://uniandes-my.sharepoint.com/:v:/g/personal/m_matallanar_uniandes_edu_co/IQBx6mkVyp7VR5r0GjsOm9CgAYirSv2gaPetVfIsW1uXr04?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=u6rbcX)
