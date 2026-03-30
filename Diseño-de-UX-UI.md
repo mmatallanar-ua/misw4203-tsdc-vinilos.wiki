@@ -1,25 +1,19 @@
-# 🎨 Wireframes
+# WireFrames
 
-## 📱 Prototipo de Navegación UX/UI (Wireframe Navegable)
-
-Se diseñó un prototipo de media fidelidad que representa la navegación y las principales pantallas de la aplicación móvil Vinilos, cubriendo las historias de usuario definidas para el MVP.
-
-🔗 Acceso al prototipo:  
+## Prototipo de Navegación UX/UI (Wireframe Navegable)
 https://stitch.withgoogle.com/preview/3020127031919310987?node-id=9b2d29f84c1d476697df70544aa78b07
 
----
-
 ## HU01 - Consultar catálogo de álbumes
-<img width="621" height="1600" alt="screen" src="https://github.com/user-attachments/assets/72691de5-e133-4e77-a2b5-b90e57776c79" />
+<img width="621" height="1600" alt="image" src="https://github.com/user-attachments/assets/46480348-54d3-4e0a-86df-b3883b1d8be9" />
 
 ## HU02 - Consultar la información detallada de un álbum
 <img width="523" height="1600" alt="screen" src="https://github.com/user-attachments/assets/c88fc658-a191-4a64-9a55-23debf2749d0" />
 
 ## HU03 - Consultar el listado de artistas
-<img width="706" height="1600" alt="image" src="https://github.com/user-attachments/assets/7897b73e-8a16-4ef6-96b1-bfb00c35eac3" />
+<img width="673" height="1600" alt="image" src="https://github.com/user-attachments/assets/4ae9ce4b-a6e2-48a7-9c96-af875ae7e370" />
 
 ## HU04 - Consultar la información detallada de un artista
-<img width="519" height="1600" alt="image" src="https://github.com/user-attachments/assets/33d4aaf2-92ba-4272-bfb2-dedb0193da39" />
+<img width="519" height="1600" alt="image" src="https://github.com/user-attachments/assets/5895c0ec-6eba-47b5-b3ce-b7dd3d941858" />
 
 ## HU05 - Consultar listado de coleccionistas
 <img width="584" height="1600" alt="image" src="https://github.com/user-attachments/assets/58480e22-ed31-4ead-83de-468fcbfe1c37" />
