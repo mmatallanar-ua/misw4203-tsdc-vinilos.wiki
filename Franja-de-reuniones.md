@@ -38,3 +38,11 @@ SEMANA 2
  
 - En caso de ser necesario, los Daily Standup asincrónicos podrán realizarse de forma **sincrónica** agendando una sesión en Microsoft Teams.
 - Cualquier cambio de horario debe notificarse con al menos **24 horas de anticipación** al canal oficial del equipo.
+
+---
+ 
+## Serie de sesiones en Microsoft Teams
+
+A continuación se presenta la agenda planificada de reuniones:
+
+<img width="888" alt="image" src="https://github.com/user-attachments/assets/96b13e58-a32c-4ba7-a46b-0fff75d36b41" />
