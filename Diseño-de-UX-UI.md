@@ -28,5 +28,5 @@ https://stitch.withgoogle.com/preview/3020127031919310987?node-id=9b2d29f84c1d47
 ## HU07 - Crear un álbum
 <img width="352" height="1600" alt="image" src="https://github.com/user-attachments/assets/3a958ec3-37a8-486b-8847-02ccb6bbe8b0" />
 
-## HU08 - Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo
+## HU08 - Asociar tracks con un álbum
 <img width="548" height="1600" alt="image" src="https://github.com/user-attachments/assets/3ca3d619-6204-4528-95c0-a4b0882ac3bb" />
