@@ -8,25 +8,25 @@ Se diseñó un prototipo de media fidelidad que representa la navegación y las 
 https://stitch.withgoogle.com/preview/3020127031919310987?node-id=9b2d29f84c1d476697df70544aa78b07
 
 ## HU01 - Consultar catálogo de álbumes
-<img width="621" height="1600" alt="image" src="https://github.com/user-attachments/assets/46480348-54d3-4e0a-86df-b3883b1d8be9" />
+<img width="661" height="1600" alt="image" src="https://github.com/user-attachments/assets/fac5c817-23d0-42d3-8cce-567f1be5431d" />
 
 ## HU02 - Consultar la información detallada de un álbum
-<img width="523" height="1600" alt="screen" src="https://github.com/user-attachments/assets/c88fc658-a191-4a64-9a55-23debf2749d0" />
+<img width="340" height="1600" alt="image" src="https://github.com/user-attachments/assets/dc2b8eaa-9343-47e2-abe6-c2325b26d7f6" />
 
 ## HU03 - Consultar el listado de artistas
-<img width="673" height="1600" alt="image" src="https://github.com/user-attachments/assets/4ae9ce4b-a6e2-48a7-9c96-af875ae7e370" />
+<img width="526" height="1600" alt="image" src="https://github.com/user-attachments/assets/a8ff912f-e687-422a-b6d7-bc844f995497" />
 
 ## HU04 - Consultar la información detallada de un artista
-<img width="519" height="1600" alt="image" src="https://github.com/user-attachments/assets/5895c0ec-6eba-47b5-b3ce-b7dd3d941858" />
+<img width="302" height="1600" alt="image" src="https://github.com/user-attachments/assets/7d3a0e0d-aeb2-4845-9277-1e55757631b7" />
 
 ## HU05 - Consultar listado de coleccionistas
-<img width="584" height="1600" alt="image" src="https://github.com/user-attachments/assets/58480e22-ed31-4ead-83de-468fcbfe1c37" />
+<img width="516" height="1600" alt="image" src="https://github.com/user-attachments/assets/c11d1609-5489-4f52-943e-76e5d9dd89e4" />
 
 ## HU06 - Consultar la información detallada de coleccionista
-<img width="565" height="1600" alt="image" src="https://github.com/user-attachments/assets/339c8987-c241-491e-8c6e-99d8ad665b97" />
+<img width="326" height="1600" alt="image" src="https://github.com/user-attachments/assets/6e97345c-0d01-41a0-84c3-e6129e82be53" />
 
 ## HU07 - Crear un álbum
-<img width="494" height="1341" alt="image" src="https://github.com/user-attachments/assets/03b2ad69-ab82-4c0b-80fd-05134d3aa185" />
+<img width="352" height="1600" alt="image" src="https://github.com/user-attachments/assets/3a958ec3-37a8-486b-8847-02ccb6bbe8b0" />
 
 ## HU08 - Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo
-![HU08](https://github.com/user-attachments/assets/86652144-7fce-4f3c-a99b-17ae1208a6ac)
+<img width="548" height="1600" alt="image" src="https://github.com/user-attachments/assets/3ca3d619-6204-4528-95c0-a4b0882ac3bb" />
