@@ -7,6 +7,9 @@ Se diseñó un prototipo de media fidelidad que representa la navegación y las 
 🔗 Acceso al prototipo:  
 https://stitch.withgoogle.com/preview/3020127031919310987?node-id=9b2d29f84c1d476697df70544aa78b07
 
+## Home
+<img width="696" height="1600" alt="image" src="https://github.com/user-attachments/assets/121c9d3d-d958-4910-99ba-cb4899b9906f" />
+
 ## HU01 - Consultar catálogo de álbumes
 <img width="661" height="1600" alt="image" src="https://github.com/user-attachments/assets/704aa719-e9db-4343-8416-b6246863a6e3" />
 
