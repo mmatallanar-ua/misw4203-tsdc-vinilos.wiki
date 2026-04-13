@@ -5,7 +5,7 @@
 Se diseñó un prototipo de media fidelidad que representa la navegación y las principales pantallas de la aplicación móvil Vinilos, cubriendo las historias de usuario definidas para el MVP.
 
 🔗 Acceso al prototipo:  
-https://stitch.withgoogle.com/preview/3020127031919310987?node-id=9b2d29f84c1d476697df70544aa78b07
+https://stitch.withgoogle.com/preview/468341238899169164?node-id=b737ee7038784d978af7771fad11be11
 
 ## Home
 <img width="696" height="1600" alt="image" src="https://github.com/user-attachments/assets/121c9d3d-d958-4910-99ba-cb4899b9906f" />
