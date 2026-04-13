@@ -14,7 +14,7 @@
 
 [Historias de Usuario](Historias-de-usuario)
 
-[Planeación](Planeación)
+[Planeación y seguimiento](Planeación-y-seguimiento)
 
 [Diseño de UX/UI](Diseño-de-UX-UI)
 
