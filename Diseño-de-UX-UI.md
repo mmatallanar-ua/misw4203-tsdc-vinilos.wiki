@@ -8,13 +8,13 @@ Se diseñó un prototipo de media fidelidad que representa la navegación y las 
 https://stitch.withgoogle.com/preview/3020127031919310987?node-id=9b2d29f84c1d476697df70544aa78b07
 
 ## HU01 - Consultar catálogo de álbumes
-<img width="340" alt="image" src="https://github.com/user-attachments/assets/fac5c817-23d0-42d3-8cce-567f1be5431d" />
+<img width="661" height="1600" alt="image" src="https://github.com/user-attachments/assets/704aa719-e9db-4343-8416-b6246863a6e3" />
 
 ## HU02 - Consultar la información detallada de un álbum
-<img width="340" alt="image" src="https://github.com/user-attachments/assets/dc2b8eaa-9343-47e2-abe6-c2325b26d7f6" />
+<img width="340" height="1600" alt="image" src="https://github.com/user-attachments/assets/b5ca3ecb-c3b1-4f61-a8bf-f38315b307be" />
 
 ## HU03 - Consultar el listado de artistas
-<img width="340" height="1600" alt="image" src="https://github.com/user-attachments/assets/a8ff912f-e687-422a-b6d7-bc844f995497" />
+<img width="526" height="1600" alt="image" src="https://github.com/user-attachments/assets/0e7a2a6f-ab1f-4996-9ea6-acb008b50a9c" />
 
 ## HU04 - Consultar la información detallada de un artista
 <img width="302" height="1600" alt="image" src="https://github.com/user-attachments/assets/7d3a0e0d-aeb2-4845-9277-1e55757631b7" />
