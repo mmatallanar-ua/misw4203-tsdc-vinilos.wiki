@@ -23,6 +23,7 @@
 # Sprint 1
 
 [Arquitectura](Arquitectura)
+[Estrategia de pruebas](Estrategia-de-pruebas)
 
 ---
 
