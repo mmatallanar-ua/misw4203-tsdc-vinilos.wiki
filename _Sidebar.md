@@ -26,7 +26,7 @@
 
 [Estrategia de pruebas](Estrategia-de-pruebas)
 
-[Draft APK](tree/develop/apk)
+[Draft APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/develop/apk)
 
 ---
 
