@@ -30,6 +30,7 @@
 
 [Draft APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/develop/apk)
 
+[Seguimiento 1](Seguimiento-1-‐-Sprint 1)
 ---
 
 # Sprint 2
