@@ -26,6 +26,8 @@
 
 [Estrategia de pruebas](Estrategia-de-pruebas)
 
+[Draft APK](tree/develop/apk)
+
 ---
 
 # Sprint 2
