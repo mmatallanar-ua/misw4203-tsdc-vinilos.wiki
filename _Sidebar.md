@@ -18,6 +18,8 @@
 
 [Diseño de UX/UI](Diseño-de-UX-UI)
 
+[Retrospectiva](Retrospectiva)
+
 ---
 
 # Sprint 1
