@@ -1,6 +1,6 @@
 ## Evidencias de pruebas automatizadas
 
-Se publica el reporte HTML con los resultados de pruebas instrumentadas:
+Se publica el reporte HTML con los resultados de pruebas:
 
 - 29 pruebas ejecutadas
 - 0 fallos
