@@ -1,6 +1,6 @@
-## Evidencias de pruebas automatizadas
+## Evidencias de pruebas automatizadas de la estrategia de pruebas
 
-Se publica el reporte HTML con los resultados de pruebas:
+Se publica el reporte HTML con los resultados de pruebas implementadas:
 
 - 29 pruebas ejecutadas
 - 0 fallos
