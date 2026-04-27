@@ -22,7 +22,7 @@
 
 ## ✅ Elementos de acción
 
-- **@Victor Cruz** — Continuar cierre de HU de autenticación, usuarios y períodos, incluyendo integraciones pendientes. *Fecha límite: próximo seguimiento.* [27:14]  
+- **@Victor Cruz** — Continuar cierre de HU de autenticación, usuarios y períodos, incluyendo integraciones pendientes. 
 - **@Victor Cruz** — Compartir componentes base reutilizables con el equipo. [27:42]  
 
 - **@Julio Rodríguez** — Completar HU de espacios académicos y vinculaciones. [28:11]  
