@@ -28,7 +28,7 @@
 
 [Estrategia de pruebas](Estrategia-de-pruebas)
 
-[Draft APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/develop/apk)
+[APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/develop/apk)
 
 [Seguimiento 1](Seguimiento-1-%E2%80%90-Sprint-1)
 
