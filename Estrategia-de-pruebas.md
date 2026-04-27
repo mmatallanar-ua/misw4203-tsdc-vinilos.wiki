@@ -56,8 +56,8 @@ Vinilos es una aplicación móvil Android para la consulta de un catálogo de m�
 ### 2.2. Duración de la Iteración de Pruebas
 
 - **Duración Total:** 1 semana
-- **Fecha inicio iteración:** Por definir
-- **Fecha fin iteración:** Por definir
+- **Fecha inicio iteración:** 20/04/26
+- **Fecha fin iteración:** 26/04/26
 - **Jornada laboral:** 8 horas diarias por ingeniero
 - **Equipo:** Grupo 3
 
