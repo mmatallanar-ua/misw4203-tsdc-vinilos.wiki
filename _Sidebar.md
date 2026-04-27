@@ -32,6 +32,8 @@
 
 [Seguimiento 1](Seguimiento-1-%E2%80%90-Sprint-1)
 
+[Seguimiento 2](Seguimiento-2-%E2%80%90-Sprint-1)
+
 
 ---
 
