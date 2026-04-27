@@ -34,6 +34,7 @@
 
 [Seguimiento 2](Seguimiento-2-%E2%80%90-Sprint-1)
 
+[Evidencias de Pruebas](Evidencias-de-Pruebas)
 
 ---
 
