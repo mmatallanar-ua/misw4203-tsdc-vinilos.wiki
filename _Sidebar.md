@@ -42,7 +42,7 @@
 
 [Sprint 2](Sprint-2)
 
-[Seguimiento 1](Sprint 2 - Seguimiento 1)
+[Seguimiento 1](Seguimiento-1-‐-Sprint-2)
 
 ---
 
