@@ -24,7 +24,7 @@
 
 # Sprint 1
 
-[Arquitectura](Arquitectura)
+[Diseño de Arquitectura](Arquitectura)
 
 [Estrategia de pruebas](Estrategia-de-pruebas)
 
@@ -40,9 +40,21 @@
 
 # Sprint 2
 
-[Sprint 2](Sprint-2)
+[Diseño de Arquitectura](Arquitectura)
+
+[Estrategia de pruebas](Estrategia-de-pruebas)
+
+[Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
+
+[Reflexión estimación Sprint 1](Reflexión-estimación-Sprint-1)
+
+[Burndown Chart Sprint 1](Burndown-Chart-Sprint-1)
+
+[APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/main/apk)
 
 [Seguimiento 1](Seguimiento-1-‐-Sprint-2)
+
+[Perfilamiento App Sprint 2](Perfilamiento-App-Sprint-2)
 
 ---
 
