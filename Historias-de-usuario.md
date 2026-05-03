@@ -9,7 +9,7 @@
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Miguel Matallana | 
 | [HU07](HU07) |Crear un álbum |Como coleccionista quiero agregar un álbum al listado |Victor Cruz  |
 | [HU08](HU08) |Asociar tracks con un álbum  | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|Victor Cruz| 
-| [HU09]() | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opiníon | Pendiente | 
+| [HU09](HU09) | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opiníon | Alejandro Ortiz Perdomo | 
 | [HU010]() | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Pendiente | 
 | [HU011]() | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Pendiente | 
 | [HU012]() | Agregar músicos a una banda | Como coleccionista quiero agregar músicos a una banda para actualizar su información | Pendiente | 
