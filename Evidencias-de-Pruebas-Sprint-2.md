@@ -1,0 +1,9 @@
+## Evidencias de pruebas automatizadas de la estrategia de pruebas - Sprint 2
+
+Se publica el reporte HTML con los resultados de las pruebas implementadas:
+
+- 86 pruebas ejecutadas
+- 0 fallos
+- 100% éxito
+
+🔗 [Ver reporte completo en GitHub Pages](https://mmatallanar-ua.github.io/misw4203-tsdc-vinilos/)
