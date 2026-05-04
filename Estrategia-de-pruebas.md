@@ -59,7 +59,7 @@ Vinilos es una aplicación móvil Android para la consulta de un catálogo de m�
 - **Fecha inicio iteración:** 20/04/26
 - **Fecha fin iteración:** 26/04/26
 - **Jornada laboral:** 8 horas diarias por ingeniero
-- **Equipo:** Grupo 3
+- **Equipo:** Grupo 1
 
 ### 2.3. Presupuesto de Pruebas
 
@@ -76,14 +76,13 @@ Se utilizarán los equipos ya disponibles por los integrantes del equipo (sin co
 **Computadores de desarrollo:**
 - PC HP — 16 GB RAM, AMD Ryzen 7000
 - Apple MacBook Pro (M3) — 36 GB RAM
-- Apple Mac Pro (M3) — 18 GB RAM
+- Apple MacBook Pro (M3) — 18 GB RAM
 - Apple MacBook Pro (M4 Pro) — 24 GB RAM
-- 8 PCs Mac Pro
 
 **Dispositivos físicos para pruebas:**
-- Samsung Galaxy S22 Ultra — 12 GB RAM (Android)
+- Samsung Galaxy Z Flip 6 — 12 GB RAM (Android)
 - Xiaomi Poco X7 (Android)
-- Oppo A79 — 8+4 GB RAM, 256 GB almacenamiento (Android)
+- Oppo A79 — 8 GB RAM, 256 GB almacenamiento (Android)
 
 #### 2.3.3. Recursos Económicos
 
@@ -92,7 +91,7 @@ Se utilizarán los equipos ya disponibles por los integrantes del equipo (sin co
 | CI/CD Pipeline | GitHub Actions | Durante toda la semana | 0 | Ejecución automatizada de pruebas en cada push (plan gratuito) |
 | Gestión de Proyecto | Jira / GitHub Issues | Durante toda la semana | 0 | Gestión de casos de prueba e incidencias (plan gratuito) |
 | Almacenamiento de reportes | Google Drive / GitHub | Durante toda la semana | 0 | Almacenamiento de capturas, logs y reportes de pruebas |
-| Servidor backend | AWS EC2 t3.small + RDS t3.micro | Durante toda la semana | 8 | Despliegue del backend NestJS + PostgreSQL para pruebas sobre entorno real |
+| Servidor backend | GCP Virtual Machine e2.small  | Durante toda la semana | 8 | Despliegue del backend TypeScript |
 | **Total** | | | **8** | |
 
 ### 2.4. TNT (Técnicas, Niveles y Tipos) de Pruebas
