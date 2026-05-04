@@ -61,7 +61,7 @@ Al observar el burndown chart se identifican los siguientes comportamientos:
 
 ---
 
-## 📏 Reflexión sobre la Estimación del Sprint
+## 📏 Reflexión sobre la Estimación del Sprint 1
 
 Desde la perspectiva de estimación, el Sprint 1 presenta varios aprendizajes relevantes:
 
