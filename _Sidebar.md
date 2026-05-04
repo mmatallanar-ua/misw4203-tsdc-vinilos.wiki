@@ -50,7 +50,7 @@
 
 [Burndown Chart Sprint 1](Burndown-Chart-y-Reflexión-Estimación-Sprint-1)
 
-[Reflexión estimación Sprint 1](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/wiki/Burndown-Chart-y-Reflexión-Estimación-Sprint-1#-reflexión-sobre-la-estimación-del-sprint)
+[Reflexión estimación Sprint 1](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/wiki/Burndown-Chart-y-Reflexión-Estimación-Sprint-1#-reflexión-sobre-la-estimación-del-sprint-1)
 
 [Seguimiento 1](Seguimiento-1-‐-Sprint-2)
 
