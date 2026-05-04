@@ -42,7 +42,7 @@
 
 [Diseño de Arquitectura](Arquitectura)
 
-[Estrategia de pruebas](Estrategia-de-pruebas)
+[Estrategia de pruebas](Estrategia-de-pruebas-Sprint-2)
 
 [APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/main/apk)
 
