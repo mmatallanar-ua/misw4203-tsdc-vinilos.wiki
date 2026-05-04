@@ -50,7 +50,7 @@
 
 [Reflexión estimación Sprint 1](Reflexión-estimación-Sprint-1)
 
-[Burndown Chart Sprint 1](Burndown-Chart-Sprint-1)
+[Burndown Chart Sprint 1](Burndown-Chart-y-Reflexión-Estimación-Sprint-1)
 
 [Seguimiento 1](Seguimiento-1-‐-Sprint-2)
 
