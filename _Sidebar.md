@@ -48,7 +48,7 @@
 
 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
-[Reflexión estimación Sprint 1](Reflexión-estimación-Sprint-1)
+[Reflexión estimación Sprint 1](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/wiki/Burndown-Chart-y-Reflexión-Estimación-Sprint-1#-reflexión-sobre-la-estimación-del-sprint)
 
 [Burndown Chart Sprint 1](Burndown-Chart-y-Reflexión-Estimación-Sprint-1)
 
