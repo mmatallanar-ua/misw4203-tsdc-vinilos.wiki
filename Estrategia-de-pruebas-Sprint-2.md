@@ -320,90 +320,25 @@ Para cada escenario y dispositivo se deben registrar los siguientes valores:
  
 ## 6. Resultados de Perfilamiento
  
-Completar las tablas y adjuntar las capturas del Android Profiler para cada escenario y dispositivo.
+Completar las tablas y adjuntar las capturas del Android Profiler para cada dispositivo.
  
-### 6.1. Gama Alta — Samsung Galaxy Z Flip 6
+### 6.1. Capturas del Android Profiler
  
-| Escenario | CPU (%) | Mem (MB) | Red (KB) | Energía | Observaciones |
-|---|---|---|---|---|---|
-| E1 – Carga inicial del catálogo de álbumes (cold start) | | | | | |
-| E2 – Consulta de detalle de álbum | | | | | |
-| E3 – Listado de artistas (tab switch) | | | | | |
-| E4 – Detalle de artista (solicitudes paralelas) | | | | | |
-| E5 – Listado de coleccionistas | | | | | |
-| E6 – Detalle de coleccionista (solicitudes paralelas) | | | | | |
-| E7 – Creación de un álbum | | | | | |
-| E8 – Asociar track a un álbum | | | | | |
-| E9 – Comentar un álbum | | | | | |
-| E10 – Navegación multi-tab con caché warm | | | | | |
- 
-### 6.2. Gama Media — Xiaomi Poco X7
- 
-| Escenario | CPU (%) | Mem (MB) | Red (KB) | Energía | Observaciones |
-|---|---|---|---|---|---|
-| E1 – Carga inicial del catálogo de álbumes (cold start) | | | | | |
-| E2 – Consulta de detalle de álbum | | | | | |
-| E3 – Listado de artistas (tab switch) | | | | | |
-| E4 – Detalle de artista (solicitudes paralelas) | | | | | |
-| E5 – Listado de coleccionistas | | | | | |
-| E6 – Detalle de coleccionista (solicitudes paralelas) | | | | | |
-| E7 – Creación de un álbum | | | | | |
-| E8 – Asociar track a un álbum | | | | | |
-| E9 – Comentar un álbum | | | | | |
-| E10 – Navegación multi-tab con caché warm | | | | | |
- 
-### 6.3. Gama Baja — Oppo A79
- 
-| Escenario | CPU (%) | Mem (MB) | Red (KB) | Energía | Observaciones |
-|---|---|---|---|---|---|
-| E1 – Carga inicial del catálogo de álbumes (cold start) | | | | | |
-| E2 – Consulta de detalle de álbum | | | | | |
-| E3 – Listado de artistas (tab switch) | | | | | |
-| E4 – Detalle de artista (solicitudes paralelas) | | | | | |
-| E5 – Listado de coleccionistas | | | | | |
-| E6 – Detalle de coleccionista (solicitudes paralelas) | | | | | |
-| E7 – Creación de un álbum | | | | | |
-| E8 – Asociar track a un álbum | | | | | |
-| E9 – Comentar un álbum | | | | | |
-| E10 – Navegación multi-tab con caché warm | | | | | |
- 
-> **Leyenda —** CPU: pico máximo (%). Memoria: incremento neto sobre baseline (MB). Red: total datos recibidos (KB). Energía: L = Light · M = Medium · H = Heavy.
- 
-### 6.4. Capturas del Android Profiler
- 
-Para cada escenario, insertar la captura de pantalla del Android Profiler mostrando CPU, Memoria, Red y Energía. Indicar el nombre del escenario y el dispositivo como título de cada imagen.
+Para cada dispositivo, insertar la captura de pantalla del Android Profiler mostrando CPU, Memoria, Red y Energía.
  
 #### Gama Celular — Celular
  
-**E1 – Carga inicial del catálogo de álbumes (cold start)**
-[ Captura Android Profiler — E1 · Gama Celular ]
+**CPU**
+[ Captura Android Profiler - Live View ]
  
-**E2 – Consulta de detalle de álbum**
-[ Captura Android Profiler — E2 · Gama Celular ]
+**Memoria**
+[ Captura Android Profiler - Live View ]
  
-**E3 – Listado de artistas (tab switch)**
-[ Captura Android Profiler — E3 · Gama Celular ]
+**Red**
+[ Captura App Inspection — Network Inspector ]
  
-**E4 – Detalle de artista (solicitudes paralelas)**
-[ Captura Android Profiler — E4 · Gama Celular ]
- 
-**E5 – Listado de coleccionistas**
-[ Captura Android Profiler — E5 · Gama Celular ]
- 
-**E6 – Detalle de coleccionista (solicitudes paralelas)**
-[ Captura Android Profiler — E6 · Gama Celular ]
- 
-**E7 – Creación de un álbum**
-[ Captura Android Profiler — E7 · Gama Celular ]
- 
-**E8 – Asociar track a un álbum**
-[ Captura Android Profiler — E8 · Gama Celular ]
- 
-**E9 – Comentar un álbum**
-[ Captura Android Profiler — E9 · Gama Celular ]
- 
-**E10 – Navegación multi-tab con caché warm**
-[ Captura Android Profiler — E10 · Gama Celular ]
+**Energía**
+[ Captura Android Profiler — System Trace ]
 
 ---
  
