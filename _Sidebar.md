@@ -58,6 +58,8 @@
 
 [Evidencias de Pruebas](Evidencias-de-Pruebas-Sprint-2)
 
+[Microoptimizaciones](Microoptimizaciones)
+
 ---
 
 # Sprint 3
