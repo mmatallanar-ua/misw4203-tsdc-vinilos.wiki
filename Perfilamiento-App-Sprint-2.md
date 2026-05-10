@@ -9,4 +9,4 @@ En esta sección se centraliza el análisis de desempeño de la aplicación, inc
 
 El detalle completo del perfilamiento, se encuentra en el siguiente documento:
 
-🔗 [Documento de Perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/m_matallanar_uniandes_edu_co/IQD8A99k00fPTpZpMt8Fa9B_AbBIPVOcsEFxxlZoNL-2kFo?e=DLcYMC)
+🔗 [Documento de Perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/m_matallanar_uniandes_edu_co/IQCPfKENy3ZmQK9sESifI_1OAdxKrxT6WC7UicglclakMOg?e=UnSmXv)
