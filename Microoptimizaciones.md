@@ -1,4 +1,4 @@
-# Reporte Técnico: Corrutinas y Optimizaciones — Vinilos (MISW4203)
+# Reporte Técnico: Corrutinas y Microoptimizaciones — Vinilos Grupo 1
  
 **AGP:** 8.9.3 · Gradle Lint ejecutado con AGP 8.4.0  
 **Warnings de Lint antes / después:** 61 → ~4  
