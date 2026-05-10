@@ -3,8 +3,32 @@
 > Versión: 2.0
 
 ## Diagrama de Contexto
-<img width="830" height="773" alt="image" src="https://github.com/user-attachments/assets/8c66ea35-42c8-4e94-a7d6-8d2588c498df" />
+```mermaid
+flowchart TB
+    Visitante(["👤 Visitante
+(Usuario anónimo)"])
+    Coleccionista(["👤 Coleccionista
+(Usuario registrado)"])
 
+    subgraph SistemaVinilos["Sistema Vinilos"]
+        AppMovil["App Móvil Vinilos"]
+    end
+
+    subgraph BackendVinilos["Backend Vinilos"]
+        APIRest["Vinilos API REST"]
+    end
+
+    Visitante --> AppMovil
+    Coleccionista -->AppMovil
+    AppMovil --> APIRest
+    AppMovil --> APIRest
+ 
+
+    style SistemaVinilos fill:#dbeafe,stroke:#3b82f6
+    style BackendVinilos fill:#f0fdf4,stroke:#22c55e
+```
+
+---
 
 ## Diagrama de Clases
 <img width="1318" height="1880" alt="image" src="https://github.com/user-attachments/assets/44396e98-e937-4efd-9a1e-8fe039ac39aa" />
