@@ -282,4 +282,4 @@ classDiagram
 
 
 ## Diagrama de Paquetes
-<img width="1569" height="1027" alt="image" src="https://github.com/user-attachments/assets/d91bc0d0-fd60-40b7-bee4-fa740abb48d3" />
+<img width="1569" height="727" alt="image" src="https://github.com/user-attachments/assets/d91bc0d0-fd60-40b7-bee4-fa740abb48d3" />
