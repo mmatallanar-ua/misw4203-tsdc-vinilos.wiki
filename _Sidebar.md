@@ -40,7 +40,7 @@
 
 # Sprint 2
 
-[Diseño de Arquitectura](Arquitectura)
+[Diseño de Arquitectura](Arquitectura-Sprint-2)
 
 [Estrategia de pruebas](Estrategia-de-pruebas-Sprint-2)
 
