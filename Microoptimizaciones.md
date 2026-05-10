@@ -621,13 +621,6 @@ Aplicado en `AlbumCard`, `MusicianCard`, `PerformerChip` (`AlbumDetailScreen.kt:
 | 3 | `ImageLoader` global con crossfade + memory/disk cache | `VinilosApplication.kt` | Carga uniforme con caché de 2 niveles + transición visual para todos los `AsyncImage` |
 | 4 | Write-through cache en `createAlbum`, `addTrack`, `addComment` | `AlbumRepositoryImpl.kt`, `AlbumDao.kt` | Evita lecturas stale entre POST y siguiente refetch; consistencia offline tras escritura online |
  
-**Verificación:**
- 
-```bash
-./gradlew :app:assembleDebug        # BUILD SUCCESSFUL
-./gradlew :app:testDebugUnitTest    # BUILD SUCCESSFUL (5 tests nuevos para write-through cache, 0 failures)
-```
- 
 ---
  
 ## Parte III — Recomendaciones Futuras
