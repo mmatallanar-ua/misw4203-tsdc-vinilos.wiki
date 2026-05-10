@@ -555,8 +555,7 @@ classDiagram
 
 ## Diagrama de Componentes
 <img width="1104" height="1346" alt="ComponentDiagram" src="https://github.com/user-attachments/assets/9ed8ae0a-94de-4360-b561-6421b7cde0fc" />
-/Users/mmatallana/projects/out/temp-architecture-sprint2/misw4203-tsdc-vinilos/docs-arch/03-componentes/ComponentDiagram.png
-
+<img width="1103" height="1345" alt="ComponentDiagram" src="https://github.com/user-attachments/assets/65aef89c-3755-4719-8d5e-50ef523626d6" />
 
 ## Diagrama de Paquetes
 <img width="1569" height="1227" alt="image" src="https://github.com/user-attachments/assets/d91bc0d0-fd60-40b7-bee4-fa740abb48d3" />
