@@ -1,8 +1,5 @@
 # Resultados Sprint 2 — Pruebas y Perfilamiento
  
-**Aplicación:** Vinilos | **Plataforma:** Android (Kotlin) | **Fecha:** 10 de mayo de 2026  
-**Equipo:** Grupo 1 – MISW-4203
- 
 ---
  
 ## Evidencias de pruebas automatizadas
