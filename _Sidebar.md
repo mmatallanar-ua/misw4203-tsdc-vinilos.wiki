@@ -28,7 +28,7 @@
 
 [Estrategia de pruebas](Estrategia-de-pruebas)
 
-[APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/main/apk)
+[APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/release-1.1.1/apk)
 
 [Seguimiento 1](Seguimiento-1-%E2%80%90-Sprint-1)
 
@@ -44,7 +44,7 @@
 
 [Estrategia de pruebas](Estrategia-de-pruebas-Sprint-2)
 
-[APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/main/apk)
+[APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/release-1.2.1/apk)
 
 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
