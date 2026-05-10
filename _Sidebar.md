@@ -54,6 +54,8 @@
 
 [Seguimiento 1](Seguimiento-1-‐-Sprint-2)
 
+[Seguimiento 2](Seguimiento-2-‐-Sprint-2)
+
 [Perfilamiento App Sprint 2](Perfilamiento-App-Sprint-2)
 
 [Evidencias de Pruebas](Evidencias-de-Pruebas-Sprint-2)
