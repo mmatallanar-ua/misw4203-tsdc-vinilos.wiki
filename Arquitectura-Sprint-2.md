@@ -554,7 +554,7 @@ classDiagram
 ---
 
 ## Diagrama de Componentes
-<img width="778" height="442" alt="image" src="https://github.com/user-attachments/assets/7bf78a65-ef96-4bc7-a5fa-2bfe71034070" />
+<img width="1104" height="1346" alt="ComponentDiagram" src="https://github.com/user-attachments/assets/9ed8ae0a-94de-4360-b561-6421b7cde0fc" />
 
 
 ## Diagrama de Paquetes
