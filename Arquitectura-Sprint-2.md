@@ -31,6 +31,7 @@ flowchart TB
 ---
 
 ## Diagrama de Clases
+> Ampliar diagrama para mayor detalle
 ```mermaid
 classDiagram
     direction TB
