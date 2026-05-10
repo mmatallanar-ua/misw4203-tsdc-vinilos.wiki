@@ -41,10 +41,40 @@ classDiagram
     class AlbumListScreen {
         <<Composable>>
         +onAlbumClick(Long) Unit
+        +onCreateAlbumClick() Unit
+    }
+    class AlbumDetailScreen {
+        <<Composable>>
+        +onAddTrackClick(Long) Unit
+        +onAddCommentClick(Long) Unit
+    }
+    class CreateAlbumScreen {
+        <<Composable>>
+        +onNavigateBack() Unit
+    }
+    class AddTrackScreen {
+        <<Composable>>
+        +albumId Long
+        +onNavigateBack() Unit
+    }
+    class AddCommentScreen {
+        <<Composable>>
+        +albumId Long
+        +onNavigateBack() Unit
     }
     class MusicianListScreen {
         <<Composable>>
         +onMusicianClick(Int) Unit
+    }
+    class MusicianDetailScreen {
+        <<Composable>>
+    }
+    class CollectorListScreen {
+        <<Composable>>
+        +onCollectorClick(Int) Unit
+    }
+    class CollectorDetailScreen {
+        <<Composable>>
     }
 
     %% ════════════════════════════════════════
@@ -55,15 +85,53 @@ classDiagram
         -GetAlbumsUseCase getAlbums
         +StateFlow~AlbumListUiState~ uiState
         +retry() Unit
-        -load() Unit
+    }
+    class AlbumDetailViewModel {
+        <<ViewModel>>
+        -GetAlbumDetailUseCase getAlbumDetail
+        +StateFlow~AlbumDetailUiState~ uiState
+    }
+    class CreateAlbumViewModel {
+        <<ViewModel>>
+        -CreateAlbumUseCase createAlbum
+        +StateFlow~CreateAlbumUiState~ uiState
+        +submit(CreateAlbumInput) Unit
+    }
+    class AddTrackViewModel {
+        <<ViewModel>>
+        -AddTrackUseCase addTrack
+        +StateFlow~AddTrackUiState~ uiState
+        +submit(Long, CreateTrackRequest) Unit
+    }
+    class AddCommentViewModel {
+        <<ViewModel>>
+        -AddCommentUseCase addComment
+        +StateFlow~AddCommentUiState~ uiState
+        +submit(Long, String, Int, Int) Unit
     }
     class MusicianListViewModel {
         <<ViewModel>>
         -GetMusiciansUseCase getMusicians
         +StateFlow~MusicianListUiState~ uiState
         +retry() Unit
-        -load() Unit
     }
+    class MusicianDetailViewModel {
+        <<ViewModel>>
+        -GetMusicianDetailUseCase getMusicianDetail
+        +StateFlow~MusicianDetailUiState~ uiState
+    }
+    class CollectorListViewModel {
+        <<ViewModel>>
+        -GetCollectorsUseCase getCollectors
+        +StateFlow~CollectorListUiState~ uiState
+        +retry() Unit
+    }
+    class CollectorDetailViewModel {
+        <<ViewModel>>
+        -GetCollectorDetailUseCase getCollectorDetail
+        +StateFlow~CollectorDetailUiState~ uiState
+    }
+
     class AlbumListUiState {
         <<sealed interface>>
         Loading
@@ -71,10 +139,44 @@ classDiagram
         Empty
         Error~Boolean isNetworkError~
     }
+    class AlbumDetailUiState {
+        <<sealed interface>>
+        Loading
+        Success~AlbumDetail~
+        Error~Boolean isNetworkError~
+    }
+    class CreateAlbumUiState {
+        <<sealed interface>>
+        Idle
+        Loading
+        Success
+        Error~String~
+    }
+    class AddTrackUiState {
+        <<sealed interface>>
+        Idle
+        Loading
+        Success
+        Error~String~
+    }
+    class AddCommentUiState {
+        <<sealed interface>>
+        Idle
+        Loading
+        Success
+        Error~String~
+    }
     class MusicianListUiState {
         <<sealed interface>>
         Loading
         Success~List~MusicianSummary~~
+        Empty
+        Error~Boolean isNetworkError~
+    }
+    class CollectorListUiState {
+        <<sealed interface>>
+        Loading
+        Success~List~CollectorSummary~~
         Empty
         Error~Boolean isNetworkError~
     }
@@ -86,6 +188,22 @@ classDiagram
         -AlbumRepository repository
         +invoke() List~Album~
     }
+    class GetAlbumDetailUseCase {
+        -AlbumRepository repository
+        +invoke(Long) AlbumDetail
+    }
+    class CreateAlbumUseCase {
+        -AlbumRepository repository
+        +invoke(CreateAlbumInput) Album
+    }
+    class AddTrackUseCase {
+        -AlbumRepository repository
+        +invoke(Long, CreateTrackRequest) Track
+    }
+    class AddCommentUseCase {
+        -AlbumRepository repository
+        +invoke(Long, String, Int, Int) Comment
+    }
     class GetMusiciansUseCase {
         -MusicianRepository repository
         +invoke() List~MusicianSummary~
@@ -93,6 +211,14 @@ classDiagram
     class GetMusicianDetailUseCase {
         -MusicianRepository repository
         +invoke(Int) Musician
+    }
+    class GetCollectorsUseCase {
+        -CollectorRepository repository
+        +invoke() List~CollectorSummary~
+    }
+    class GetCollectorDetailUseCase {
+        -CollectorRepository repository
+        +invoke(Int) CollectorDetail
     }
 
     %% ════════════════════════════════════════
@@ -102,11 +228,19 @@ classDiagram
         <<interface>>
         +getAlbums() List~Album~
         +getAlbumById(Long) AlbumDetail
+        +createAlbum(CreateAlbumInput) Album
+        +addTrack(Long, CreateTrackRequest) Track
+        +addComment(Long, String, Int, Int) Comment
     }
     class MusicianRepository {
         <<interface>>
         +getMusicians() List~MusicianSummary~
         +getMusicianDetail(Int) Musician
+    }
+    class CollectorRepository {
+        <<interface>>
+        +getCollectors() List~CollectorSummary~
+        +getCollectorDetail(Int) CollectorDetail
     }
 
     %% ════════════════════════════════════════
@@ -130,6 +264,14 @@ classDiagram
         +List~Performer~ performers
         +List~Comment~ comments
     }
+    class CreateAlbumInput {
+        +String name
+        +String cover
+        +String releaseDate
+        +String description
+        +String genre
+        +String recordLabel
+    }
     class MusicianSummary {
         +Int id
         +String name
@@ -145,27 +287,88 @@ classDiagram
         +List~Album~ albums
         +List~MusicianPrize~ prizes
     }
+    class CollectorSummary {
+        +Int id
+        +String name
+        +String telephone
+        +String email
+    }
+    class CollectorDetail {
+        +Int id
+        +String name
+        +String telephone
+        +String email
+        +String description
+        +List~CollectorAlbum~ collectorAlbums
+        +List~Performer~ favoritePerformers
+        +List~CollectorComment~ comments
+    }
 
     %% ════════════════════════════════════════
-    %%  ANDROID — CAPA DATOS
+    %%  ANDROID — CAPA DATOS: CACHÉ LOCAL (Room)
+    %% ════════════════════════════════════════
+    class VinilosDatabase {
+        <<RoomDatabase>>
+        +albumDao() AlbumDao
+        +musicianDao() MusicianDao
+        +collectorDao() CollectorDao
+    }
+    class AlbumDao {
+        <<Dao>>
+        +getAlbums() List~AlbumEntity~
+        +getAlbumById(Long) AlbumDetailEntity
+        +insertAlbums(List~AlbumEntity~) Unit
+        +insertAlbumDetail(AlbumDetailEntity) Unit
+    }
+    class MusicianDao {
+        <<Dao>>
+        +getMusicians() List~MusicianListEntity~
+        +getMusicianDetail(Int) MusicianDetailEntity
+        +insertMusicians(List~MusicianListEntity~) Unit
+    }
+    class CollectorDao {
+        <<Dao>>
+        +getCollectors() List~CollectorEntity~
+        +getCollectorDetail(Int) CollectorDetailEntity
+        +insertCollectors(List~CollectorEntity~) Unit
+    }
+
+    %% ════════════════════════════════════════
+    %%  ANDROID — CAPA DATOS: REPOSITORIOS IMPL
     %% ════════════════════════════════════════
     class AlbumRepositoryImpl {
         -VinilosApiService api
+        -AlbumDao albumDao
         +getAlbums() List~Album~
         +getAlbumById(Long) AlbumDetail
+        +createAlbum(CreateAlbumInput) Album
+        +addTrack(Long, CreateTrackRequest) Track
+        +addComment(Long, String, Int, Int) Comment
     }
     class MusicianRepositoryImpl {
         -VinilosApiService api
+        -MusicianDao musicianDao
         +getMusicians() List~MusicianSummary~
         +getMusicianDetail(Int) Musician
+    }
+    class CollectorRepositoryImpl {
+        -VinilosApiService api
+        -CollectorDao collectorDao
+        +getCollectors() List~CollectorSummary~
+        +getCollectorDetail(Int) CollectorDetail
     }
     class VinilosApiService {
         <<interface>>
         +getAlbums() List~AlbumDto~
         +getAlbum(Long) AlbumDto
+        +createAlbum(CreateAlbumRequestDto) AlbumDto
         +getMusicians() List~MusicianDetailDto~
         +getMusicianDetail(Int) MusicianDetailDto
         +getPrizeDetail(Int) PrizeDetailDto
+        +getCollectors() List~CollectorDto~
+        +getCollectorDetail(Int) CollectorDetailDto
+        +addTrack(Long, CreateTrackRequest) TrackDto
+        +addComment(Long, CreateCommentRequest) CommentDto
     }
 
     %% ════════════════════════════════════════
@@ -177,17 +380,20 @@ classDiagram
         +getAlbums() Album[]
         +getAlbum(id) Album
         +createAlbum(dto) Album
-        +updateAlbum(id, dto) Album
-        +deleteAlbum(id) void
+        +addTrack(id, dto) Track
+        +addComment(id, dto) Comment
     }
     class MusicianController {
         <<Controller>>
         -MusicianService service
         +getMusicians() Musician[]
         +getMusician(id) Musician
-        +createMusician(dto) Musician
-        +updateMusician(id, dto) Musician
-        +deleteMusician(id) void
+    }
+    class CollectorController {
+        <<Controller>>
+        -CollectorService service
+        +getCollectors() Collector[]
+        +getCollector(id) Collector
     }
 
     %% ════════════════════════════════════════
@@ -195,21 +401,21 @@ classDiagram
     %% ════════════════════════════════════════
     class AlbumService {
         <<Service>>
-        -Repository~AlbumEntity~ albumRepo
         +findAll() AlbumEntity[]
         +findOne(id) AlbumEntity
         +create(dto) AlbumEntity
-        +update(id, dto) AlbumEntity
-        +delete(id) void
+        +addTrack(id, dto) TrackEntity
+        +addComment(id, dto) CommentEntity
     }
     class MusicianService {
         <<Service>>
-        -Repository~MusicianEntity~ musicianRepo
         +findAll() MusicianEntity[]
         +findOne(id) MusicianEntity
-        +create(dto) MusicianEntity
-        +update(id, dto) MusicianEntity
-        +delete(id) void
+    }
+    class CollectorService {
+        <<Service>>
+        +findAll() CollectorEntity[]
+        +findOne(id) CollectorEntity
     }
 
     %% ════════════════════════════════════════
@@ -241,36 +447,98 @@ classDiagram
         +Track[] tracks
         +Comment[] comments
     }
+    class CollectorEntity {
+        <<Entity>>
+        +number id
+        +string name
+        +string telephone
+        +string email
+        +string description
+        +CollectorAlbum[] collectorAlbums
+        +Performer[] favoritePerformers
+    }
 
     %% ════════════════════════════════════════
-    %%  RELACIONES — Android MVVM
+    %%  RELACIONES — View → ViewModel
     %% ════════════════════════════════════════
     AlbumListScreen        -->  AlbumListViewModel       : observa
-    MusicianListScreen     -->  MusicianListViewModel     : observa
-    AlbumListViewModel     ..>  AlbumListUiState          : emite
-    MusicianListViewModel  ..>  MusicianListUiState       : emite
-    AlbumListViewModel     -->  GetAlbumsUseCase          : usa
-    MusicianListViewModel  -->  GetMusiciansUseCase       : usa
-    MusicianListViewModel  -->  GetMusicianDetailUseCase  : usa
-    GetAlbumsUseCase       -->  AlbumRepository           : usa
-    GetMusiciansUseCase    -->  MusicianRepository        : usa
-    GetMusicianDetailUseCase --> MusicianRepository       : usa
+    AlbumDetailScreen      -->  AlbumDetailViewModel     : observa
+    CreateAlbumScreen      -->  CreateAlbumViewModel     : observa
+    AddTrackScreen         -->  AddTrackViewModel        : observa
+    AddCommentScreen       -->  AddCommentViewModel      : observa
+    MusicianListScreen     -->  MusicianListViewModel    : observa
+    MusicianDetailScreen   -->  MusicianDetailViewModel  : observa
+    CollectorListScreen    -->  CollectorListViewModel   : observa
+    CollectorDetailScreen  -->  CollectorDetailViewModel : observa
+
+    AlbumListViewModel     ..>  AlbumListUiState         : emite
+    AlbumDetailViewModel   ..>  AlbumDetailUiState       : emite
+    CreateAlbumViewModel   ..>  CreateAlbumUiState       : emite
+    AddTrackViewModel      ..>  AddTrackUiState          : emite
+    AddCommentViewModel    ..>  AddCommentUiState        : emite
+    MusicianListViewModel  ..>  MusicianListUiState      : emite
+    CollectorListViewModel ..>  CollectorListUiState     : emite
+
+    %% ════════════════════════════════════════
+    %%  RELACIONES — ViewModel → Use Cases
+    %% ════════════════════════════════════════
+    AlbumListViewModel      -->  GetAlbumsUseCase          : usa
+    AlbumDetailViewModel    -->  GetAlbumDetailUseCase     : usa
+    CreateAlbumViewModel    -->  CreateAlbumUseCase        : usa
+    AddTrackViewModel       -->  AddTrackUseCase           : usa
+    AddCommentViewModel     -->  AddCommentUseCase         : usa
+    MusicianListViewModel   -->  GetMusiciansUseCase       : usa
+    MusicianDetailViewModel -->  GetMusicianDetailUseCase  : usa
+    CollectorListViewModel  -->  GetCollectorsUseCase      : usa
+    CollectorDetailViewModel --> GetCollectorDetailUseCase : usa
+
+    %% ════════════════════════════════════════
+    %%  RELACIONES — Use Cases → Repositorios
+    %% ════════════════════════════════════════
+    GetAlbumsUseCase         -->  AlbumRepository          : usa
+    GetAlbumDetailUseCase    -->  AlbumRepository          : usa
+    CreateAlbumUseCase       -->  AlbumRepository          : usa
+    AddTrackUseCase          -->  AlbumRepository          : usa
+    AddCommentUseCase        -->  AlbumRepository          : usa
+    GetMusiciansUseCase      -->  MusicianRepository       : usa
+    GetMusicianDetailUseCase -->  MusicianRepository       : usa
+    GetCollectorsUseCase     -->  CollectorRepository      : usa
+    GetCollectorDetailUseCase --> CollectorRepository      : usa
+
+    %% ════════════════════════════════════════
+    %%  RELACIONES — Implementaciones y caché
+    %% ════════════════════════════════════════
     AlbumRepository        <|.. AlbumRepositoryImpl      : implementa
     MusicianRepository     <|.. MusicianRepositoryImpl   : implementa
-    AlbumRepositoryImpl    -->  VinilosApiService         : llama
-    MusicianRepositoryImpl -->  VinilosApiService         : llama
+    CollectorRepository    <|.. CollectorRepositoryImpl  : implementa
+
+    AlbumRepositoryImpl    -->  VinilosApiService         : HTTP
+    AlbumRepositoryImpl    -->  AlbumDao                  : caché
+    MusicianRepositoryImpl -->  VinilosApiService         : HTTP
+    MusicianRepositoryImpl -->  MusicianDao               : caché
+    CollectorRepositoryImpl --> VinilosApiService         : HTTP
+    CollectorRepositoryImpl --> CollectorDao              : caché
+
+    VinilosDatabase        "1" *-- "1" AlbumDao           : contiene
+    VinilosDatabase        "1" *-- "1" MusicianDao        : contiene
+    VinilosDatabase        "1" *-- "1" CollectorDao       : contiene
+
     AlbumDetail            "1" *-- "0..*" Track
     AlbumDetail            "1" *-- "0..*" Performer
     AlbumDetail            "1" *-- "0..*" Comment
     Musician               "1" *-- "0..*" MusicianPrize
+    CollectorDetail        "1" *-- "0..*" CollectorAlbum
+    CollectorDetail        "1" *-- "0..*" CollectorComment
 
     %% ════════════════════════════════════════
     %%  RELACIONES — Backend NestJS
     %% ════════════════════════════════════════
     AlbumController        -->  AlbumService             : delega
     MusicianController     -->  MusicianService          : delega
+    CollectorController    -->  CollectorService         : delega
     AlbumService           -->  AlbumEntity              : gestiona
     MusicianService        -->  MusicianEntity           : gestiona
+    CollectorService       -->  CollectorEntity          : gestiona
     PerformerEntity        <|-- MusicianEntity           : extiende
     AlbumEntity            "1" --> "0..*" PerformerEntity : tiene
 
@@ -279,6 +547,7 @@ classDiagram
     %% ════════════════════════════════════════
     VinilosApiService      ..>  AlbumController          : HTTP /albums
     VinilosApiService      ..>  MusicianController       : HTTP /musicians
+    VinilosApiService      ..>  CollectorController      : HTTP /collectors
 ```
 
 ---
