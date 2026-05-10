@@ -342,6 +342,57 @@ Para cada dispositivo, insertar la captura de pantalla del Android Profiler most
 
 ---
  
-## 7. Conclusión
+## 7. Análisis de Desempeño
+ 
+Una vez recolectadas las métricas de los 10 escenarios sobre los tres dispositivos físicos, el equipo realizará el análisis de desempeño siguiendo el proceso descrito a continuación.
+ 
+### 7.1. Identificación del Escenario de Mayor Impacto por Dispositivo
+ 
+Para cada dispositivo se identificará el escenario con mayor presión sobre el sistema, considerando de forma conjunta las cuatro métricas recolectadas: CPU, memoria, red y energía. El criterio de selección priorizará los escenarios que concentren simultáneamente el mayor pico de CPU, el mayor salto de memoria (Δ = pico − baseline) y la mayor actividad de red, ya que estos representan la carga más exigente para el dispositivo en condiciones reales de uso.
+ 
+### 7.2. Comparación entre Gamas
+ 
+Los resultados de cada escenario se compararán entre los tres dispositivos para determinar el impacto de la fragmentación de Android en el desempeño de la aplicación. El análisis cubrirá:
+ 
+- **CPU:** comparación de picos y promedios entre gamas, identificando si la diferencia de procesador genera saturación sostenida en gama baja o media.
+- **Memoria:** comparación del baseline y del pico por dispositivo, distinguiendo entre diferencias estructurales del sistema operativo y diferencias atribuibles al comportamiento de la app.
+- **Red:** identificación de los escenarios con mayor volumen de datos transferidos y correlación con los picos de CPU y memoria (e.g., carga de imágenes con Coil durante cold start).
+- **Energía:** verificación de que ningún escenario supere el nivel Medium en ningún dispositivo; si se detecta nivel Heavy, se documentará como hallazgo crítico.
+### 7.3. Clasificación de Escenarios por Nivel de Impacto
+ 
+Cada escenario se clasificará en una de tres categorías según los valores medianos registrados:
+ 
+| Categoría | Criterio orientativo |
+|---|---|
+| **Alto impacto** | CPU pico > 50% **o** Δ memoria > 35 MB **o** red > 20 KB/s en cualquier dispositivo |
+| **Impacto moderado** | CPU pico entre 25–50% **y** Δ memoria entre 15–35 MB **y** red entre 10–20 KB/s |
+| **Bajo impacto** | CPU pico < 25% **y** Δ memoria < 15 MB **y** red < 10 KB/s en todos los dispositivos |
+ 
+Esta clasificación orientará la priorización de las optimizaciones propuestas: los escenarios de alto impacto recibirán optimizaciones obligatorias para la siguiente iteración; los de impacto moderado, opcionales; los de bajo impacto, ninguna acción requerida.
+ 
+### 7.4. Análisis por Capa Técnica
+ 
+Cuando un escenario se clasifique como de alto o moderado impacto, el equipo profundizará en la causa raíz revisando cada capa de la arquitectura:
+ 
+- **Capa de red (Retrofit/OkHttp + Coil):** se revisará si el pico de red coincide con la ausencia de caché warm o con la carga simultánea de múltiples imágenes, y si la latencia por request supera umbrales esperados para la red de prueba (~50 Mbps).
+- **Capa de persistencia (Room):** se verificará si las operaciones de I/O en `Dispatchers.IO` generan contención de hilos o si el esquema actual (TypeConverters, índices) introduce overhead observable en los traces de CPU.
+- **Capa de presentación (Compose + ViewModels):** se revisará si los picos de CPU coinciden con recomposiciones extensas en listas largas o con la resolución de múltiples corrutinas concurrentes, correlacionando los eventos del `RenderThread` con los instantes de mayor actividad en el profiler.
+- **Gestión de corrutinas:** se verificará que el patrón `async/awaitAll()` reduce efectivamente la latencia en escenarios con requests paralelos (E4, E6) respecto a una ejecución secuencial estimada.
+### 7.5. Validación del Impacto Energético
+ 
+El análisis energético se realizará a partir del System Trace del Android Profiler, evaluando tres indicadores:
+ 
+- **Distribución de carga entre núcleos:** se verificará que la carga esté distribuida entre los núcleos disponibles y que ninguno permanezca al máximo de frecuencia de forma sostenida.
+- **Patrón de actividad de CPU:** se comprobará que la app presente ráfagas cortas e intermitentes (asociadas a interacciones del usuario) en lugar de carga continua en reposo.
+- **Variación de batería:** se confirmará que la métrica de batería no registre caídas perceptibles durante la ejecución de ningún escenario individual.
+Un escenario se marcará con alerta energética si el Energy Profiler reporta nivel **Medium** o superior de forma sostenida por más de 10 segundos consecutivos.
+ 
+### 7.6. Derivación de Optimizaciones
+ 
+A partir de los hallazgos anteriores, el equipo derivará un conjunto de optimizaciones propuestas para la siguiente iteración. Cada optimización deberá especificar el problema identificado, la capa técnica afectada, el impacto esperado en las métricas y el esfuerzo estimado de implementación. Las optimizaciones se priorizarán según la combinación de impacto esperado y esfuerzo: se implementarán primero las de alto impacto y bajo esfuerzo, dejando para iteraciones posteriores las de esfuerzo medio o alto.
+ 
+---
+ 
+## 8. Conclusión
  
 Esta estrategia de pruebas para Vinilos v2.0 cubre las funcionalidades core de la aplicación: listado y detalle de álbumes, listado y detalle de artistas, listado y detalle de coleccionistas, creación de álbumes y asociación de tracks. Con un enfoque de pirámide de automatización y una duración de dos semanas, el equipo Grupo 1 garantizará una cobertura completa, combinando pruebas unitarias sobre la lógica de negocio (ViewModels, repositorios, casos de uso) con pruebas de UI automatizadas sobre los flujos principales, pruebas exploratorias manuales para identificar defectos visuales y de usabilidad, y pruebas de perfilamiento sobre los tres dispositivos físicos disponibles (gama alta, media y baja) para detectar cuellos de botella de rendimiento en CPU, memoria, red y energía.
