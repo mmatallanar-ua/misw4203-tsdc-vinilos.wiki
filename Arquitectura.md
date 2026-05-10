@@ -1,5 +1,7 @@
 # Arquitectura
 
+> Versión: 1.0
+
 ## Diagrama de Contexto
 ```mermaid
 flowchart TB
