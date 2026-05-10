@@ -612,17 +612,6 @@ Aplicado en `AlbumCard`, `MusicianCard`, `PerformerChip` (`AlbumDetailScreen.kt:
  
 ---
  
-### 6. Resumen de optimizaciones aplicadas en este sprint
- 
-| # | Optimización | Archivo(s) | Beneficio |
-|---|---|---|---|
-| 1 | `@Index(value = ["name"])` en entidades | `data/local/entity/*Entity.kt` | `ORDER BY name ASC` evita full-table sort. DB v3 → v4 con destructive migration |
-| 2 | `key(track.id)` y `key(comment.id)` en `Column.forEach` | `AlbumDetailScreen.kt` | Insertar un track/comment via HU08/HU09 no recompone los anteriores |
-| 3 | `ImageLoader` global con crossfade + memory/disk cache | `VinilosApplication.kt` | Carga uniforme con caché de 2 niveles + transición visual para todos los `AsyncImage` |
-| 4 | Write-through cache en `createAlbum`, `addTrack`, `addComment` | `AlbumRepositoryImpl.kt`, `AlbumDao.kt` | Evita lecturas stale entre POST y siguiente refetch; consistencia offline tras escritura online |
- 
----
- 
 ## Parte III — Recomendaciones Futuras
  
 1. **Agregar lint baseline** para no regresar: `./gradlew updateLintBaseline`
