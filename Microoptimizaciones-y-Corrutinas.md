@@ -13,8 +13,8 @@ Este reporte consolida dos conjuntos de mejoras aplicadas al módulo `app/` del 
 
    **Reportes GitHub Pages**
    
-   - 🔹 [Reporte Lint inicial](https://mmatallanar-ua.github.io/misw4203-tsdc-vinilos/lint/old)
-   - 🔹 [Reporte Lint final](https://mmatallanar-ua.github.io/misw4203-tsdc-vinilos/lint/new)
+   - 🔹 [Reporte Lint inicial](https://mmatallanar-ua.github.io/misw4203-tsdc-vinilos/lint/sprint-2/old)
+   - 🔹 [Reporte Lint final](https://mmatallanar-ua.github.io/misw4203-tsdc-vinilos/lint/sprint-2/new)
 2. **Corrutinas y microoptimizaciones** — se aplicaron patrones de concurrencia estructurada, optimizaciones de recomposición Compose, mejoras de acceso a Room, configuración de caché de imágenes con Coil y ajustes de red con Retrofit/OkHttp.
 ---
  
