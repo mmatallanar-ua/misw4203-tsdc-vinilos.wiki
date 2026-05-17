@@ -18,7 +18,7 @@
 
 > A continuación se presenta el burndown chart del Sprint 2:
 
-<img width="562" height="507" alt="image" src="https://github.com/user-attachments/assets/5cde7dee-4870-42f0-968b-b841a2448580" />
+<img width="1322" height="1190" alt="image" src="https://github.com/user-attachments/assets/69d11131-525a-43ba-98ed-c038d2c04b84" />
 
 ---
 
