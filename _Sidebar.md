@@ -66,4 +66,24 @@
 
 # Sprint 3
 
-[Sprint 3](Sprint-3)
+[Diseño de Arquitectura](Arquitectura-Sprint-3)
+
+[Estrategia de pruebas](Estrategia-de-pruebas-Sprint-3)
+
+[APK]()
+
+[Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+
+[Burndown Chart Sprint 2](Burndown-Chart-y-Reflexión-Estimación-Sprint-2)
+
+[Reflexión estimación Sprint 2](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/wiki/Burndown-Chart-y-Reflexión-Estimación-Sprint-2#-reflexión-sobre-la-estimación-del-sprint-2)
+
+[Seguimiento 1](Seguimiento-1-‐-Sprint-3)
+
+[Seguimiento 2](Seguimiento-2-‐-Sprint-3)
+
+[Microoptimizaciones y Corrutinas](Microoptimizaciones-y-Corrutinas-Sprint-3)
+
+[Perfilamiento App Sprint 3](Perfilamiento-App-Sprint-3)
+
+[Evidencias de Pruebas](Evidencias-de-Pruebas-Sprint-3)
