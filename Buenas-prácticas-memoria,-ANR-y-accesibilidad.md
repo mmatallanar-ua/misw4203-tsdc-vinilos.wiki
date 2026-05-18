@@ -4,7 +4,7 @@ Documento de evidencia (MISW4203 · TSDC · Vinilos). Recoge las prácticas
 aplicadas en el código para **reducir el consumo de memoria**, **evitar ANRs**
 y **mejorar la accesibilidad**, con la cita `archivo:línea` que las respalda.
 
-> Complementa a [`corrutinas-y-microoptimizaciones.md`](./corrutinas-y-microoptimizaciones.md),
+> Complementa a [`Microoptimizaciones y Corrutinas`](Microoptimizaciones-y-Corrutinas-Sprint-3),
 > que documenta el detalle de corrutinas y microoptimizaciones con evidencia
 > antes/después por commit. Aquí se consolidan las tres dimensiones de calidad
 > pedidas y se evitan duplicar los fragmentos ya documentados allí.
