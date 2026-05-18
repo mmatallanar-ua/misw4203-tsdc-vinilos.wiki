@@ -1026,10 +1026,8 @@ classDiagram
 ---
 
 ## Diagrama de Componentes
-<img width="1103" height="845" alt="ComponentDiagram" src="https://github.com/user-attachments/assets/65aef89c-3755-4719-8d5e-50ef523626d6" />
 <img width="1199" height="1732" alt="ComponentDiagram" src="https://github.com/user-attachments/assets/3b304585-c0e7-43bf-a0d7-1ec79fd18803" />
 
 
 ## Diagrama de Paquetes
-<img width="2224" height="705" alt="PackageDiagram" src="https://github.com/user-attachments/assets/bb4f36d8-f8fa-4798-86f8-2bf65094e0ac" />
-<img width="3221" height="837" alt="PackageDiagram" src="https://github.com/user-attachments/assets/94021984-25f8-4136-a72d-1c95667bb653" />
+<img width="3221" height="937" alt="PackageDiagram" src="https://github.com/user-attachments/assets/94021984-25f8-4136-a72d-1c95667bb653" />
