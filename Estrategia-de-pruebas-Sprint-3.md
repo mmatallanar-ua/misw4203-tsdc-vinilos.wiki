@@ -1236,7 +1236,7 @@ Se aplicará un enfoque de pirámide de automatización: base sólida de pruebas
 | Perfilamiento | Android Profiler (CPU, Memory, Network, Energy) | Latest | Medición de rendimiento en dispositivos físicos |
 | Interceptor de Red | OkHttp Interceptor | Latest | Captura de peticiones HTTP para métricas de red |
 | CI/CD | GitHub Actions | — | Ejecución automatizada del pipeline de pruebas |
-| Gestión de Proyecto | Jira / GitHub Issues | Cloud | Gestión de casos de prueba e incidencias |
+| Gestión de Proyecto | GitHub Issues | Cloud | Gestión de casos de prueba e incidencias |
 | Control de Versiones | Git | Latest | Control de código y scripts de prueba |
 | IDE | Android Studio | Latest | Desarrollo, ejecución local de pruebas y perfilamiento |
  
