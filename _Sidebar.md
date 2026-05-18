@@ -70,7 +70,7 @@
 
 [Estrategia de pruebas](Estrategia-de-pruebas-Sprint-3)
 
-[APK]()
+[APK](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/release-1.3.0/apk)
 
 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
