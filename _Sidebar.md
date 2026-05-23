@@ -86,6 +86,8 @@
 
 [Buenas prácticas memoria, ANR y accesibilidad](Buenas-prácticas-memoria,-ANR-y-accesibilidad)
 
+[Accesibilidad](Reporte-de-Accesibilidad)
+
 [Perfilamiento App Sprint 3](Perfilamiento-App-Sprint-3)
 
 [Evidencias de Pruebas](Evidencias-de-Pruebas-Sprint-3)
