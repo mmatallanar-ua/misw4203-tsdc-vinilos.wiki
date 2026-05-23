@@ -265,7 +265,7 @@ No se registraron ANRs ni crashes en ninguno de los dos dispositivos. La revisi�
 
 ### 4.5 Videos de las ejecuciones
 
-Cada dispositivo grabó video completo de la ejecución (`--record-video`). Los archivos se publicaron como assets de la release `entrega-5.2-videos` del repositorio para que sean reproducibles desde el propio Wiki:
+Cada dispositivo grabó video completo de la ejecución (`--record-video`). Los archivos se subieron a OneDrive como assets externos para que sean observables referenciados desde esta Wiki:
 
 **`redfin` Pixel 5 / API 30 — ejecución completa (10:22):**
 
