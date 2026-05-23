@@ -34,7 +34,7 @@ El escáner detectó que las etiquetas de las pestañas inactivas de la barra de
 
 | Antes | Después |
 |:---:|:---:|
-| ![Hallazgo en barra de navegación]<img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1.png" width="350"> | ![Corrección aplicada]<img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1-fix.png" width="350">(images/detalleAlbum1-fix.png) |
+| ![Hallazgo en barra de navegación] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1.png" width="350"> | ![Corrección aplicada]<img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1-fix.png" width="350">(images/detalleAlbum1-fix.png) |
 
 **Archivos modificados:**
 
