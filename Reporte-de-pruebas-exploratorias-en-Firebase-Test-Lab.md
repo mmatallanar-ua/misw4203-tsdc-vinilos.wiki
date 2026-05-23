@@ -2,7 +2,7 @@
 
 **Proyecto:** Vinilos (`com.misw4203.vinilos`)
 
-**Curso:** MISW4203 — Tópicos selectos en ingeniería de software
+**Curso:** MISW4203 — Ingeniería de software para aplicaciones móviles
 
 **Fecha de ejecución:** 2026-05-23
 
