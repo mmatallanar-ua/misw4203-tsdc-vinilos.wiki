@@ -1,10 +1,15 @@
 # Reporte de pruebas Robo en Firebase Test Lab — Entrega 5.2
 
 **Proyecto:** Vinilos (`com.misw4203.vinilos`)
+
 **Curso:** MISW4203 — Tópicos selectos en ingeniería de software
+
 **Fecha de ejecución:** 2026-05-23
-**Build:** APK release (`app-release.apk`) construido sobre la rama `develop`
+
+**Build:** APK release (`app-release.apk`)
+
 **Matriz objeto del reporte:** `matrix-2nq49zan2iqeh` (dispositivos físicos, Firebase Test Lab)
+
 
 > Este documento es autocontenido: incluye comandos, snippets del Robo script, las gráficas de rendimiento, el reporte de accesibilidad y los videos de las corridas. Las conclusiones están sustentadas dentro del propio texto y no requieren acceso al proyecto Firebase del autor.
 
