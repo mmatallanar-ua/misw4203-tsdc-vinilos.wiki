@@ -22,13 +22,13 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 
 | Pantalla | Imagen |
 |---|:---:|
-| Detalle de álbum (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleAlbum1.png" width="350"> |
-| Detalle de álbum (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleAlbum1_2.png" width="350"> |
-| Nuevo álbum — paso 1 | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/nuevoAlbum1.png" width="350"> |
-| Nuevo álbum — paso 2 | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/nuevoAlbum2.png" width="350"> |
-| Agregar track | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarTrack.png" width="350"> |
-| Agregar comentario (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarComentario.png" width="350"> |
-| Agregar comentario (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarComentario_2.png" width="350"> |
+| Detalle de álbum (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1.png" width="350"> |
+| Detalle de álbum (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1_2.png" width="350"> |
+| Nuevo álbum — paso 1 | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/nuevoAlbum1.png" width="350"> |
+| Nuevo álbum — paso 2 | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/nuevoAlbum2.png" width="350"> |
+| Agregar track | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarTrack.png" width="350"> |
+| Agregar comentario (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarComentario.png" width="350"> |
+| Agregar comentario (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarComentario_2.png" width="350"> |
 
 ---
 
@@ -36,12 +36,12 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 
 | Pantalla | Imagen |
 |---|:---:|
-| Detalle de artista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleArtista1.png" width="350"> |
-| Detalle de artista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleArtista2.png" width="350"> |
-| Agregar álbum a artista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarAlbumArtista1.png" width="350"> |
-| Agregar álbum a artista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarAlbumArtista2.png" width="350"> |
-| Agregar músico a banda (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarMusico1.png" width="350"> |
-| Agregar músico a banda (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarMusico2.png" width="350"> |
+| Detalle de artista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleArtista1.png" width="350"> |
+| Detalle de artista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleArtista2.png" width="350"> |
+| Agregar álbum a artista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarAlbumArtista1.png" width="350"> |
+| Agregar álbum a artista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarAlbumArtista2.png" width="350"> |
+| Agregar músico a banda (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarMusico1.png" width="350"> |
+| Agregar músico a banda (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarMusico2.png" width="350"> |
 
 ---
 
@@ -49,12 +49,12 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 
 | Pantalla | Imagen |
 |---|:---:|
-| Detalle de banda (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleBanda1.png" width="350"> |
-| Detalle de banda (vista 1 alt) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleBanda1_2.png" width="350"> |
-| Detalle de banda (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleBanda2.png" width="350"> |
-| Detalle de banda (vista 2 alt) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleBanda2_2.png" width="350"> |
-| Artista favorito — banda (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/artistaFavoritoBanda1.png" width="350"> |
-| Artista favorito — banda (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/artistaFavoritoBanda2.png" width="350"> |
+| Detalle de banda (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleBanda1.png" width="350"> |
+| Detalle de banda (vista 1 alt) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleBanda1_2.png" width="350"> |
+| Detalle de banda (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleBanda2.png" width="350"> |
+| Detalle de banda (vista 2 alt) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleBanda2_2.png" width="350"> |
+| Artista favorito — banda (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/artistaFavoritoBanda1.png" width="350"> |
+| Artista favorito — banda (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/artistaFavoritoBanda2.png" width="350"> |
 
 ---
 
@@ -62,13 +62,13 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 
 | Pantalla | Imagen |
 |---|:---:|
-| Detalle de coleccionista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleColeccionista1.png" width="350"> |
-| Detalle de coleccionista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleColeccionista2.png" width="350"> |
-| Detalle de coleccionista (vista 3) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/detalleColeccionista3.png" width="350"> |
-| Artista favorito — músico (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/artistaFavoritoMusico1.png" width="350"> |
-| Artista favorito — músico (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/artistaFavoritoMusico2.png" width="350"> |
-| Agregar álbum a colección (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarAlbumColeecion1.png" width="350"> |
-| Agregar álbum a colección (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarAlbumColeecion2.png" width="350"> |
+| Detalle de coleccionista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista1.png" width="350"> |
+| Detalle de coleccionista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista2.png" width="350"> |
+| Detalle de coleccionista (vista 3) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3.png" width="350"> |
+| Artista favorito — músico (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/artistaFavoritoMusico1.png" width="350"> |
+| Artista favorito — músico (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/artistaFavoritoMusico2.png" width="350"> |
+| Agregar álbum a colección (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarAlbumColeecion1.png" width="350"> |
+| Agregar álbum a colección (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarAlbumColeecion2.png" width="350"> |
 
 ---
 
@@ -76,8 +76,8 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 
 | Pantalla | Imagen |
 |---|:---:|
-| Crear premio (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/crearPremio1.png" width="350"> |
-| Crear premio (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/crearPremio2.png" width="350"> |
-| Crear premio (vista 3) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/crearPremio3.png" width="350"> |
-| Agregar premio a artista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarPremio1.png" width="350"> |
-| Agregar premio a artista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/escaner/agregarPremio2.png" width="350"> |
+| Crear premio (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/crearPremio1.png" width="350"> |
+| Crear premio (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/crearPremio2.png" width="350"> |
+| Crear premio (vista 3) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/crearPremio3.png" width="350"> |
+| Agregar premio a artista (vista 1) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarPremio1.png" width="350"> |
+| Agregar premio a artista (vista 2) | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/agregarPremio2.png" width="350"> |
