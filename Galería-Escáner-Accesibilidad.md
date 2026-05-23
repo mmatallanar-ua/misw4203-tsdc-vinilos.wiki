@@ -9,7 +9,7 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 
 | Pantalla | Imagen |
 |---|:---:|
-| Listado de álbumes | ![](images/listadoAlbumes.png) |
+| Listado de álbumes | ![](https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoAlbumes.png) |
 | Listado de artistas | ![](images/listadoArtista.png) |
 | Listado de bandas | ![](images/listadoBandas.png) |
 | Listado de coleccionistas | ![](images/listadoColeccionistas.png) |
