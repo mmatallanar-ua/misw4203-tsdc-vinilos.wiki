@@ -9,12 +9,12 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 
 | Pantalla | Imagen |
 |---|:---:|
-| Listado de álbumes | ![](images/escaner/listadoAlbumes.png) |
-| Listado de artistas | ![](images/escaner/listadoArtista.png) |
-| Listado de bandas | ![](images/escaner/listadoBandas.png) |
-| Listado de coleccionistas | ![](images/escaner/listadoColeccionistas.png) |
-| Listado de premios | ![](images/escaner/listadoPremios.png) |
-| Pantalla de carga | ![](images/escaner/pantallaCarga.png) |
+| Listado de álbumes | ![](images/listadoAlbumes.png) |
+| Listado de artistas | ![](images/listadoArtista.png) |
+| Listado de bandas | ![](images/listadoBandas.png) |
+| Listado de coleccionistas | ![](images/listadoColeccionistas.png) |
+| Listado de premios | ![](images/listadoPremios.png) |
+| Pantalla de carga | ![](images/pantallaCarga.png) |
 
 ---
 
