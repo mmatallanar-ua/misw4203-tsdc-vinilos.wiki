@@ -263,27 +263,17 @@ Esta transición —entrar al detalle de un coleccionista y agregarle un perform
 
 No se registraron ANRs ni crashes en ninguno de los dos dispositivos. La revisión de `logcat` (`redfin`: 21 MB; `panther`: 20.8 MB) no muestra `FATAL EXCEPTION` ni "Application Not Responding". Las trazas presentes son las habituales de Compose, Hilt y Retrofit.
 
-### 4.5 Videos de las corridas
+### 4.5 Videos de las ejecuciones
 
 Cada dispositivo grabó video completo de la ejecución (`--record-video`). Los archivos se publicaron como assets de la release `entrega-5.2-videos` del repositorio para que sean reproducibles desde el propio Wiki:
 
-**`redfin` Pixel 5 / API 30 — corrida completa (10:22):**
+**`redfin` Pixel 5 / API 30 — ejecución completa (10:22):**
 
-<!-- PEGAR AQUÍ la URL pelada del asset de release. GitHub renderiza el player automáticamente cuando la URL está en su propia línea. Ejemplo:
-https://github.com/<usuario>/<repo>/releases/download/entrega-5.2-videos/redfin-video.mp4
--->
+[Video ejecución Pixel 5 / API 30](https://uniandes-my.sharepoint.com/:v:/g/personal/m_matallanar_uniandes_edu_co/IQDlLC57kGaaT64Sa4bPPAdjAY9qd5ABkLqacIzViQyXCeM?e=gL6TC1)
 
-**`panther` Pixel 7 / API 33 — corrida completa (10:00):**
+**`panther` Pixel 7 / API 33 — ejecución completa (10:00):**
 
-<!-- PEGAR AQUÍ la URL pelada del asset de release.
-https://github.com/<usuario>/<repo>/releases/download/entrega-5.2-videos/panther-video.mp4
--->
-
-> Pasos para hostear los videos (ejecutar una sola vez antes de publicar el Wiki):
-> 1. En el repositorio GitHub, ir a **Releases → Draft a new release**.
-> 2. Tag: `entrega-5.2-videos` (o el que prefieras). Título: "Videos matriz Robo entrega 5.2".
-> 3. Arrastrar `firebase-results/2026-05-23_11:52:04.625327_LZNT/redfin-30-es-portrait/video.mp4` y `panther-33-es-portrait/video.mp4` al área de assets. Renombrar a `redfin-video.mp4` y `panther-video.mp4` si se quiere.
-> 4. Publicar el release. Copiar la URL de cada asset (`Right-click → Copy link`) y reemplazar los comentarios HTML de arriba por la URL pelada en una línea propia. GitHub renderizará un `<video>` nativo en el Wiki.
+[Video ejecución Pixel 7 / API 33](https://uniandes-my.sharepoint.com/:v:/g/personal/m_matallanar_uniandes_edu_co/IQC_P1cNdkFeTqP1Ep0sNS0XARtoKSy_XqV-1VrLm3s9XgE?e=Jufa1A)
 
 ---
 
