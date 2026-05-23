@@ -1,6 +1,6 @@
-# Galería — Escáner de Accesibilidad (2026-05-18)
+# Galería — Escáner de Accesibilidad
 
-Pantallazos completos generados por el **Escáner de Accesibilidad de Google** el 2026-05-18. Cada imagen corresponde a una pantalla escaneada con sus hallazgos marcados. Ver el análisis y correcciones en [[Reporte-de-Accesibilidad]].
+Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. Cada imagen corresponde a una pantalla escaneada con sus hallazgos marcados. Ver el análisis y correcciones en [[Reporte-de-Accesibilidad]].
 
 
 ---
