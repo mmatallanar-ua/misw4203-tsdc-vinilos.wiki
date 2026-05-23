@@ -10,9 +10,6 @@
 
 **Matriz objeto del reporte:** `matrix-2nq49zan2iqeh` (dispositivos físicos, Firebase Test Lab)
 
-
-> Este documento es autocontenido: incluye comandos, snippets del Robo script, las gráficas de rendimiento, el reporte de accesibilidad y los videos de las corridas. Las conclusiones están sustentadas dentro del propio texto y no requieren acceso al proyecto Firebase del autor.
-
 ---
 
 ## 1. Resumen ejecutivo
