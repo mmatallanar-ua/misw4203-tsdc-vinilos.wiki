@@ -7,8 +7,6 @@
 **Matriz objeto del reporte:** `matrix-2nq49zan2iqeh` (dispositivos físicos, Firebase Test Lab)
 
 > Este documento es autocontenido: incluye comandos, snippets del Robo script, las gráficas de rendimiento, el reporte de accesibilidad y los videos de las corridas. Las conclusiones están sustentadas dentro del propio texto y no requieren acceso al proyecto Firebase del autor.
->
-> **Nota para publicación en GitHub Wiki.** Cada vez que aparezca el marcador `[IMG-DROP: ...]` en el documento, debe reemplazarse por la imagen indicada arrastrándola directamente al editor del Wiki en esa posición. Para localizar todos los puntos rápidamente, usar `Cmd+F` con la cadena `IMG-DROP`. Los videos se hostean como assets de release (ver §4.5).
 
 ---
 
