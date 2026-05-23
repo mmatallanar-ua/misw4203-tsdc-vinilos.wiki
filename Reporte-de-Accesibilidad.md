@@ -174,7 +174,7 @@ Con múltiples comentarios en pantalla, todos los botones de eliminar tenían ex
 
 | Antes | Después |
 |:---:|:---:|
-| ![Botones eliminar duplicados](images/detalleColeccionista3.png) | ![Corrección aplicada](images/detalleColeccionista3-fix.png) |
+| ![Botones eliminar duplicados] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3.png" width="350"> | ![Corrección aplicada](images/detalleColeccionista3-fix.png) |
 
 **Archivo modificado:** `ui/screens/album/AlbumDetailScreen.kt`
 ```kotlin
