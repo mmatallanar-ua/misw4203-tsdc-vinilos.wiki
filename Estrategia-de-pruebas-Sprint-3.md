@@ -1472,7 +1472,46 @@ Un escenario se marcará con alerta energética si el Energy Profiler reporta ni
 A partir de los hallazgos anteriores, el equipo derivará un conjunto de optimizaciones propuestas para la siguiente iteración. Cada optimización deberá especificar el problema identificado, la capa técnica afectada, el impacto esperado en las métricas y el esfuerzo estimado de implementación. Las optimizaciones se priorizarán según la combinación de impacto esperado y esfuerzo: se implementarán primero las de alto impacto y bajo esfuerzo, dejando para iteraciones posteriores las de esfuerzo medio o alto.
  
 ---
+## 8. Resultados Pruebas de Accesibilidad
+
+### Herramienta
  
-## 8. Conclusión
+**Accessibility Scanner** (Google LLC) — instalada en cada uno de los tres dispositivos físicos para auditar la interfaz en condiciones reales de uso.
+ 
+### Alcance
+ 
+Se auditarán todas las pantallas de la aplicación navegando por los flujos completos:
+ 
+- Listado y detalle de álbumes, artistas y coleccionistas
+- Formularios de creación: álbum, track, premio
+- Formularios de asociación: músico en banda, álbum en colección, artista favorito, álbum en discografía
+### Categorías a evaluar
+ 
+| Categoría | Criterio |
+|-----------|----------|
+| **Etiquetas de contenido** | Elementos interactivos o informativos sin `contentDescription` accesible para TalkBack |
+| **Tamaño de área de toque** | Elementos con área inferior a 48 × 48 dp (WCAG 2.5.5 / Material Design) |
+| **Contraste de texto** | Relación de contraste inferior a 4.5:1 (texto normal) o 3:1 (texto grande), según WCAG 1.4.3 |
+| **Duplicación de descripciones** | Elementos adyacentes con la misma etiqueta que generan confusión en navegación asistida |
+ 
+### Ejecución
+ 
+La revisión se realizará en los **tres dispositivos físicos** (gama alta, media y baja) para detectar diferencias atribuibles a versiones de Android o densidades de pantalla distintas. La auditoría se ejecutará activando el escaneo desde el botón flotante de Accessibility Scanner mientras se navega manualmente por cada pantalla.
+ 
+> **Nota sobre Compose:** Accessibility Scanner puede no detectar todos los problemas en pantallas construidas con Jetpack Compose. Los hallazgos de la herramienta se complementarán con revisión manual de las propiedades `semantics` en el código Compose y con pruebas manuales de TalkBack.
+ 
+### Clasificación de hallazgos
+ 
+Cada hallazgo se documentará con:
+ 
+- Pantalla afectada
+- Elemento identificado
+- Descripción del problema
+- Valor esperado vs. valor actual
+- Captura de pantalla del reporte de Accessibility Scanner
+
+---
+ 
+## 9. Conclusión
  
 Esta estrategia de pruebas para Vinilos v3.0 cubre las funcionalidades core de la aplicación, incorporando las nuevas HUs del sprint 3: agregar artistas favoritos a coleccionistas, agregar álbumes a colecciones, agregar músicos a bandas, crear premios, asociar premios a artistas y vincular álbumes a discografías. Con un enfoque de pirámide de automatización y una duración de dos semanas, el equipo Grupo 1 garantizará una cobertura completa, combinando pruebas unitarias sobre la lógica de negocio (ViewModels, repositorios, casos de uso) con pruebas de UI automatizadas sobre los flujos principales, pruebas exploratorias manuales para identificar defectos visuales y de usabilidad, exploración aleatoria con Android Monkey (30.000 eventos por semilla) para descubrir crashes y ANRs no previstos, exploración sistemática con Firebase Test Lab Robo Test para recorrer la jerarquía completa de la aplicación, revisión de accesibilidad con Accessibility Scanner para garantizar el cumplimiento de criterios WCAG en todas las pantallas, y pruebas de perfilamiento sobre los tres dispositivos físicos disponibles (gama alta, media y baja) para los 18 escenarios definidos, detectando cuellos de botella de rendimiento en CPU, memoria, red y energía.
