@@ -28,3 +28,5 @@
 
   🔗 [Ver reporte completo de Robo + Firebase Test 
   Lab](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/wiki/Reporte-de-pruebas-exploratorias-en-Firebase-Test-Lab)
+
+🔗 [Ver reporte completo de Monkey Test](Reporte-de-pruebas-exploratorias-aleatorias-Monkeys)
