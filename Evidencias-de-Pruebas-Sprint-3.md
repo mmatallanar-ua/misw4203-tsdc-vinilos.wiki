@@ -71,8 +71,8 @@
  
 | ID | Técnica | Impacto verificado |
 |----|---------|-------------------|
+| MO1 ✅ | `LazyColumn` en detalle de álbum + `Converters` de Room con `Gson` estático y `TypeToken` izados | Menor presión sobre heap Java/gráfico en E2; eliminación de allocations por acceso a columnas JSON de Room; suite E2E 138/138 verde |
 | MO3 ✅ | Concurrencia estructurada: llamadas a premios y detalle de artista/banda en paralelo (`coroutineScope` + `async`/`awaitAll`) | Latencia de E4 reducida de O(N) a O(1) respecto al número de premios; verificado en todos los dispositivos |
-| MO4 ✅ | `LazyColumn` en detalle de álbum + `Converters` de Room con `Gson` estático y `TypeToken` izados | Menor presión sobre heap Java/gráfico en E2; eliminación de allocations por acceso a columnas JSON de Room; suite E2E 138/138 verde |
 
 ---
 
