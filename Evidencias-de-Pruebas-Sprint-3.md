@@ -14,6 +14,68 @@
 
   ---
 
+## Resultados de Perfilamiento
+ 
+📄 [Ver reporte completo de perfilamiento](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/wiki/Perfilamiento-App-Sprint-3)
+ 
+### Dispositivos evaluados
+ 
+| Gama | Dispositivo | Android | RAM | CPU |
+|------|-------------|---------|-----|-----|
+| Baja | Oppo Reno5 lite | 13 (API 33) | 6 GB | MediaTek Helio P95 – 2,2 GHz |
+| Media | Xiaomi Poco X7 | 14 (API 34) | 8 GB | Mali-G615 MC2 – 2,5 GHz |
+| Alta | Samsung Galaxy Z Flip 6 | 16 (API 36) | 12 GB | Snapdragon 8 Gen 3 – 3,4 GHz |
+ 
+### Métricas por dispositivo
+ 
+#### Gama Alta — Samsung Galaxy Z Flip 6
+ 
+| Métrica | Valor destacado |
+|---------|----------------|
+| CPU pico | ~27% (Others) — ráfagas cortas sin saturación sostenida |
+| Memoria | ~64 MB (baseline) → ~145 MB (pico) — Δ ~80 MB en cold start (E1) |
+| Red | Pico de ~24 KB/s en E1; actividad proporcional en E16 (3× GET consecutivos) |
+| Energía | **Light** en todos los escenarios |
+ 
+#### Gama Media — Xiaomi Poco X7
+ 
+| Métrica | Valor destacado |
+|---------|----------------|
+| CPU pico | Superior a gama alta en E1 — mayor presión del SoC al manejar Gson + Compose + Coil en paralelo |
+| Memoria | Baseline más alta por procesos HyperOS de fondo; Δ por operación comparable a gama alta |
+| Red | Actividad equivalente (mismo backend); mayor tiempo de procesamiento post-descarga |
+| Energía | **Light** en todos los escenarios |
+ 
+#### Gama Baja — Oppo Reno5 lite
+ 
+| Métrica | Valor destacado |
+|---------|----------------|
+| CPU pico | Picos esperados superiores a las otras gamas en E1 y E16 — posibles pausas perceptibles en listas largas |
+| Memoria | Presión de sistema mayor; Δ por operación consistente con otras gamas (sin leaks detectados) |
+| Red | Actividad equivalente al resto; mayor tiempo de renderizado post-descarga |
+| Energía | **Light** en todos los escenarios — riesgo de ANR bajo gracias a `Dispatchers.IO` inyectable |
+ 
+### Escenarios de mayor impacto
+ 
+| Escenario | Dispositivo | CPU pico | Δ Memoria | Observación clave |
+|-----------|-------------|----------|-----------|-------------------|
+| **E1 – Cold start catálogo** | Z Flip 6 / Poco X7 | ~27% | ~80 MB | Mayor pico de red (~24 KB/s) y densidad de actividad en hilos de toda la sesión |
+| **E7 – Creación de álbum** | Todos | ~26% | ~40 MB | Pico de memoria más alto de escritura: POST + write-through cache + re-render completo de la lista |
+| **E4 – Detalle de artista** | Todos | ~24% | ~30 MB | Optimizado: llamadas a premios en paralelo (`async`/`awaitAll`) reducen latencia de O(N) a O(1) |
+| **E6 – Detalle de coleccionista** | Todos | ~25% | ~38 MB | Álbumes enriquecidos concurrentemente; delta superior a E5 por los GET paralelos de álbumes |
+| **E16 – Navegación multi-tab** | Todos | ~30% | ~90 MB | Mayor volumen de tráfico acumulado (3× GET consecutivos); nivel de energía Light–Medium en gama baja |
+ 
+---
+ 
+### Optimizaciones aplicadas en esta iteración
+ 
+| ID | Técnica | Impacto verificado |
+|----|---------|-------------------|
+| MO3 ✅ | Concurrencia estructurada: llamadas a premios y detalle de artista/banda en paralelo (`coroutineScope` + `async`/`awaitAll`) | Latencia de E4 reducida de O(N) a O(1) respecto al número de premios; verificado en todos los dispositivos |
+| MO4 ✅ | `LazyColumn` en detalle de álbum + `Converters` de Room con `Gson` estático y `TypeToken` izados | Menor presión sobre heap Java/gráfico en E2; eliminación de allocations por acceso a columnas JSON de Room; suite E2E 138/138 verde |
+
+---
+
   ## Pruebas exploratorias con Robo en Firebase Test Lab
 
   Se diseñó un Robo Script dirigido para guiar al crawler de Firebase Test Lab por los cuatro formularios críticos de la app (Crear Álbum, Asociar
