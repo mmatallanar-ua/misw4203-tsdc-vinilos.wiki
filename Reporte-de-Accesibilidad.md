@@ -36,7 +36,7 @@ El escáner detectó que las etiquetas de las pestañas inactivas de la barra de
 
 | Antes | Después |
 |:---:|:---:|
-| ![Hallazgo en barra de navegación] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1-fix.png" width="250"> |
+| ![Hallazgo en barra de navegación] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleAlbum1-fix.jpg" width="250"> |
 
 **Archivos modificados:**
 
@@ -97,7 +97,7 @@ Mientras se descarga la imagen de la portada, se mostraba un rectángulo de colo
 
 | Antes | Después |
 |:---:|:---:|
-| ![Hallazgo en placeholder de portada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleArtista1.png" width="250"> | ![Corrección aplicada]<img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleArtista1-fix.png" width="250">  |
+| ![Hallazgo en placeholder de portada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleArtista1.png" width="250"> | ![Corrección aplicada]<img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleArtista1-fix.jpg" width="250">  |
 
 **Archivos modificados:** `AlbumCard.kt`, `AddAlbumToBandScreen.kt`, `AddAlbumToMusicianScreen.kt`, `AddTrackScreen.kt`
 ```kotlin
@@ -120,7 +120,7 @@ Las imágenes de portadas de álbumes y fotos de artistas tenían `contentDescri
 
 | Antes | Después |
 |:---:|:---:|
-| ![Texto no expuesto en portadas] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista1.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista1-fix.png" width="250"> |
+| ![Texto no expuesto en portadas] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista1.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista1-fix.jpg" width="250"> |
 
 **Archivos modificados:** `AlbumCard.kt`, `AddAlbumToBandScreen.kt`, `AddAlbumToMusicianScreen.kt`, `AddTrackScreen.kt`
 ```kotlin
@@ -147,7 +147,7 @@ Cada comentario mostraba 5 estrellas individuales. El árbol de accesibilidad ex
 
 | Antes | Después |
 |:---:|:---:|
-| ![Estrellas duplicadas en detalle de álbum] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3-fix.png" width="250"> |
+| ![Estrellas duplicadas en detalle de álbum] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3-fix.jpg" width="250"> |
 
 **Archivo modificado:** `ui/screens/album/AlbumDetailScreen.kt`
 ```kotlin
@@ -176,7 +176,7 @@ Con múltiples comentarios en pantalla, todos los botones de eliminar tenían ex
 
 | Antes | Después |
 |:---:|:---:|
-| ![Botones eliminar duplicados] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3-fix.png" width="250"> |
+| ![Botones eliminar duplicados] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista3-fix.jpg" width="250"> |
 
 **Archivo modificado:** `ui/screens/album/AlbumDetailScreen.kt`
 ```kotlin
@@ -207,7 +207,7 @@ El label del campo de texto y el ícono del calendario tenían la misma descripc
 
 | Antes | Después |
 |:---:|:---:|
-| ![Campo de fecha con descripción duplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/nuevoAlbum1.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/nuevoAlbum1-fix.png" width="250"> |
+| ![Campo de fecha con descripción duplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/nuevoAlbum1.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/nuevoAlbum1-fix.jpg" width="250"> |
 
 **Archivo modificado:** `ui/screens/album/CreateAlbumScreen.kt`
 ```kotlin
@@ -237,7 +237,7 @@ Cada tarjeta de premio (nombre, organización, fecha) exponía sus campos de tex
 
 | Antes | Después |
 |:---:|:---:|
-| ![Premios con nodos separados] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista2.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista2-fix.png" width="250"> |
+| ![Premios con nodos separados] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista2.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/detalleColeccionista2-fix.jpg" width="250"> |
 
 **Archivo modificado:** `ui/screens/band/BandDetailScreen.kt`
 ```kotlin
