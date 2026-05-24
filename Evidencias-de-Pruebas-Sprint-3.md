@@ -125,4 +125,4 @@
 - **Cobertura real:** el Monkey permaneció dentro de Vinilos en el 65 % de los lanzamientos de actividad e invocó 23 apps externas del sistema sin dejar la app en estado inconsistente.
 - **Sin hallazgos accionables:** no se identificó ningún defecto que requiera corrección inmediata.
 
-🔗 [Ver reporte completo de Monkey Test](Reporte-de-pruebas-exploratorias-aleatorias-Monkeys)
+🔗 [Ver reporte completo de Monkey Tests](Reporte-de-pruebas-exploratorias-aleatorias-Monkeys)
