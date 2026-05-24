@@ -4,7 +4,7 @@ Análisis y correcciones derivadas de los reportes del **Escáner de Accesibilid
 
 > **Imágenes de esta página** — Los pantallazos de todas las pantallas escaneadas están en la página [[Galería-Escáner-Accesibilidad]].
 
-> **Video pruebas Talkback** — El video de validación de accesibilidad con Talkback, se encuentra en este enlace [G1 Sprint 3 Vinilos - Accesibilidad Talkback](https://uniandes-my.sharepoint.com/:v:/g/personal/m_matallanar_uniandes_edu_co/IQAcUjd2UJB6QaOBuOYXfTSoATZMBXDjhksTpd5k1VPnE7w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fAl6cy).
+> **Video pruebas TalkBack** — El video de validación de accesibilidad con TalkBack, se encuentra en el siguiente enlace [G1 Sprint 3 Vinilos - Accesibilidad Talkback](https://uniandes-my.sharepoint.com/:v:/g/personal/m_matallanar_uniandes_edu_co/IQAcUjd2UJB6QaOBuOYXfTSoATZMBXDjhksTpd5k1VPnE7w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=fAl6cy).
 
 ---
 
