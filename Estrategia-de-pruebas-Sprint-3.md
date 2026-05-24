@@ -1485,7 +1485,7 @@ Se auditarán todas las pantallas de la aplicación navegando por los flujos com
 - Listado y detalle de álbumes, artistas y coleccionistas
 - Formularios de creación: álbum, track, premio
 - Formularios de asociación: músico en banda, álbum en colección, artista favorito, álbum en discografía
-### Categorías a evaluar
+### Categorías a evaluar 
  
 | Categoría | Criterio |
 |-----------|----------|
