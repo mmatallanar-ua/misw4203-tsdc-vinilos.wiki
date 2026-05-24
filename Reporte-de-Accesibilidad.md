@@ -268,7 +268,7 @@ modifier = Modifier
 
 | Pantallazo del escáner |
 |:---:|
-| ![Botones Volver superpuestos] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/crearPremio3.png" width="250"> |
+| <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/crearPremio3.png" width="250"> |
 
 **Análisis:** Este es un **falso positivo** que ocurre durante la captura del escáner en un momento de transición de animación entre pantallas. En estado estático, cada pantalla tiene un único botón de volver. No se realizaron cambios de código.
 
