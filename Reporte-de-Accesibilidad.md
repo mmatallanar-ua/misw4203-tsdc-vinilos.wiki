@@ -71,7 +71,7 @@ El placeholder y el ícono de la barra de búsqueda tenían una opacidad reducid
 
 | Antes | Después |
 |:---:|:---:|
-| ![Hallazgo en barra de búsqueda] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoAlbumes.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoAlbumes-fix.png" width="250"> |
+| ![Hallazgo en barra de búsqueda] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoAlbumes.png" width="250"> | ![Corrección aplicada] <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoAlbumes-fix.jpg" width="250"> |
 
 **Archivo modificado:** `ui/components/SearchBarStatic.kt`
 ```kotlin
