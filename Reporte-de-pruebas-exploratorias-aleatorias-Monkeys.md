@@ -5,7 +5,7 @@
 **Comando ejecutado:** `scripts/monkey.sh`  
 **Run ID:** `20260523-135210`  
 **Artefactos:** `scripts/monkey-results/20260523-135210/`
-**Evidencias:** `[Resultados Monkey Tests](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/release-1.3.1/scripts/monkey-results/20260523-135210)`
+**Evidencias:** [Resultados Monkey Tests](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/tree/release-1.3.1/scripts/monkey-results/20260523-135210)
 
 ---
 
