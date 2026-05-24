@@ -29,4 +29,38 @@
   🔗 [Ver reporte completo de Robo + Firebase Test 
   Lab](https://github.com/mmatallanar-ua/misw4203-tsdc-vinilos/wiki/Reporte-de-pruebas-exploratorias-en-Firebase-Test-Lab)
 
+ ---
+
+## Pruebas Exploratorias Aleatorias — Monkey Test
+
+### Resultado
+
+| Métrica | Valor |
+|---|---|
+| Semillas ejecutadas | 5 / 5 |
+| Crashes | **0** |
+| ANRs | **0** |
+| Total de eventos inyectados | 149 147 |
+| Duración total | ~120 min |
+
+> ✅ **CLEAN** — las 5 semillas completaron sin crashes ni bloqueos.
+
+
+### Configuración
+
+| Parámetro | Valor |
+|---|---|
+| Eventos por semilla | 30 000 |
+| Semillas | `1`, `42`, `123`, `2024`, `7777` |
+| Throttle | 200 ms |
+| Modo | Recolectar y continuar (no gate) |
+
+
+### Hallazgos destacados
+
+- **Ciclo de vida robusto:** la app fue interrumpida ~51 veces por semilla (sistema al frente) y retomó siempre sin fallos.
+- **Estados de error seguros:** con red desconectada, las pantallas de carga y error no produjeron ningún crash.
+- **Cobertura real:** el Monkey permaneció dentro de Vinilos en el 65 % de los lanzamientos de actividad e invocó 23 apps externas del sistema sin dejar la app en estado inconsistente.
+- **Sin hallazgos accionables:** no se identificó ningún defecto que requiera corrección inmediata.
+
 🔗 [Ver reporte completo de Monkey Test](Reporte-de-pruebas-exploratorias-aleatorias-Monkeys)
