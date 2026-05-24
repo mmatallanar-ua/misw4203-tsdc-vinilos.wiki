@@ -10,7 +10,7 @@ Pantallazos completos generados por el **Escáner de Accesibilidad de Google**. 
 | Pantalla | Imagen |
 |---|:---:|
 | Listado de álbumes | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoAlbumes.png" width="350"> |
-| Listado de artistas | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoArtista.png" width="300"> |
+| Listado de artistas | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoArtista.png" width="350"> |
 | Listado de bandas | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoBandas.png" width="350"> |
 | Listado de coleccionistas | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoColeccionistas.png" width="350"> |
 | Listado de premios | <img src="https://raw.githubusercontent.com/mmatallanar-ua/misw4203-tsdc-vinilos/develop/images/listadoPremios.png" width="350"> |
